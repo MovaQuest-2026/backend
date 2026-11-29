@@ -1,9 +1,11 @@
 """Mixins for SQLAdmin views to handle dataclass-based models."""
 
 from collections.abc import AsyncGenerator
+from contextlib import asynccontextmanager
 from datetime import date, time, timedelta
 from decimal import Decimal
-from typing import Any
+from inspect import isawaitable
+from typing import Any, AsyncIterator
 
 from crudauth.utils import get_client_ip
 from sqladmin.helpers import Writer, secure_filename, stream_to_csv
@@ -16,6 +18,30 @@ from ...infrastructure.logging import get_logger
 from ...modules.audit_log.models import AdminAuditLog
 
 logger = get_logger()
+
+
+async def _maybe_await(value: Any) -> Any:
+    """Await an async SQLAlchemy result while accepting sync SQLAlchemy results too."""
+    return await value if isawaitable(value) else value
+
+
+@asynccontextmanager
+async def admin_session(session_maker: Any, **kwargs: Any) -> AsyncIterator[Any]:
+    """Open SQLAdmin's sync session, or the async session used by unit tests.
+
+    SQLAdmin binds its model views to a synchronous SQLAlchemy ``Session`` even though
+    the application uses an async-compatible database boundary elsewhere. Keeping this
+    adapter at the admin boundary prevents ``async with`` from being applied to a sync
+    session while preserving the async test doubles used by the admin view tests.
+    """
+    session = session_maker(**kwargs)
+    if hasattr(session, "__aenter__"):
+        async with session as managed:
+            yield managed
+        return
+
+    with session as managed:
+        yield managed
 
 SPREADSHEET_FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
 NUMERIC_CELL_TYPES = (int, float, Decimal, date, time, timedelta)
@@ -150,10 +176,10 @@ class DataclassModelMixin:
 
         obj = self.model(**clean_data)  # type: ignore[attr-defined]
 
-        async with self.session_maker(expire_on_commit=False) as session:  # type: ignore[attr-defined]
+        async with admin_session(self.session_maker, expire_on_commit=False) as session:  # type: ignore[attr-defined]
             session.add(obj)
-            await session.commit()
-            await session.refresh(obj)
+            await _maybe_await(session.commit())
+            await _maybe_await(session.refresh(obj))
             await self.after_model_change(data, obj, True, request)  # type: ignore[attr-defined]
             return obj
 

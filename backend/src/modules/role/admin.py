@@ -18,7 +18,13 @@ from starlette.requests import Request
 from wtforms import Form, SelectField
 
 from ...infrastructure.permissions import permission_groups
-from ...interfaces.admin.mixins import AdminAuditMixin, DataclassModelMixin, TextCsvExportMixin
+from ...interfaces.admin.mixins import (
+    AdminAuditMixin,
+    DataclassModelMixin,
+    TextCsvExportMixin,
+    _maybe_await,
+    admin_session,
+)
 from .models import Role, RolePermission, UserRole
 
 
@@ -138,7 +144,7 @@ class UserRoleAdmin(AdminAuditMixin, DataclassModelMixin, TextCsvExportMixin, Mo
     async def _deleted_account_keys(self) -> set[str]:
         """The primary keys of the accounts a soft delete has taken out, as the form spells them."""
         user_model = _user_model()
-        async with self.session_maker() as session:
-            deleted = await session.execute(select(user_model.id).where(user_model.is_deleted.is_(True)))
+        async with admin_session(self.session_maker) as session:
+            deleted = await _maybe_await(session.execute(select(user_model.id).where(user_model.is_deleted.is_(True))))
 
         return {str(identifier) for identifier in deleted.scalars().all()}
