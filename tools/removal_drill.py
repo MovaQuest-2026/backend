@@ -39,6 +39,7 @@ FEATURES: dict[str, Feature] = {
         paths=(
             "backend/src/infrastructure/auth",
             "backend/src/modules/user",
+            "backend/src/infrastructure/content/routes.py",
             "backend/scripts/create_first_superuser.py",
             "backend/scripts/canonicalize_emails.py",
             "backend/scripts/unlock_account.py",
@@ -115,13 +116,13 @@ FEATURES: dict[str, Feature] = {
             "backend/src/modules/audit_log",
             "backend/tests/unit/interfaces/admin",
             "backend/src/wiring/admin.py",
+            "backend/src/modules/content/admin.py",
         ),
         combination_paths={
             "accounts": (
                 "backend/src/modules/user/admin.py",
                 "backend/tests/unit/modules/user/test_admin.py",
             ),
-            "content": ("backend/src/modules/content/admin.py",),
             "tiers": (
                 "backend/src/modules/tier/admin.py",
                 "backend/tests/unit/modules/tier/test_admin.py",
