@@ -1,11 +1,11 @@
 """Mixins for SQLAdmin views to handle dataclass-based models."""
 
-from collections.abc import AsyncGenerator
+from collections.abc import AsyncGenerator, AsyncIterator
 from contextlib import asynccontextmanager
 from datetime import date, time, timedelta
 from decimal import Decimal
 from inspect import isawaitable
-from typing import Any, AsyncIterator
+from typing import Any
 
 from crudauth.utils import get_client_ip
 from sqladmin.helpers import Writer, secure_filename, stream_to_csv
