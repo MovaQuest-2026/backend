@@ -15,7 +15,14 @@ from wtforms import Form, SelectField
 
 from ...infrastructure.auth.setup import auth
 from ...infrastructure.database.session import local_session
-from ...interfaces.admin.mixins import AdminAuditMixin, DataclassModelMixin, TextCsvExportMixin, _safe_model_snapshot
+from ...interfaces.admin.mixins import (
+    AdminAuditMixin,
+    DataclassModelMixin,
+    TextCsvExportMixin,
+    _maybe_await,
+    _safe_model_snapshot,
+    admin_session,
+)
 from .enums import OAuthProvider
 from .models import User
 from .schemas import UserAdminUpdate
@@ -105,8 +112,8 @@ class UserAdmin(AdminAuditMixin, DataclassModelMixin, TextCsvExportMixin, ModelV
     async def _deleted_tier_keys(self) -> set[str]:
         """The primary keys of the tiers a soft delete has taken out, as the form spells them."""
         tier_model = _tier_model()
-        async with self.session_maker() as session:
-            deleted = await session.execute(select(tier_model.id).where(tier_model.is_deleted.is_(True)))
+        async with admin_session(self.session_maker) as session:
+            deleted = await _maybe_await(session.execute(select(tier_model.id).where(tier_model.is_deleted.is_(True))))
 
         return {str(identifier) for identifier in deleted.scalars().all()}
 
