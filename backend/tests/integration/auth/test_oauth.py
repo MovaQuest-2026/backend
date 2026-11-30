@@ -5,6 +5,7 @@ from urllib.parse import parse_qs, urlparse
 
 import httpx
 import pytest
+from crudauth import Principal
 from fastapi.routing import APIRoute
 from httpx import AsyncClient
 from sqlalchemy import select, update
@@ -161,7 +162,7 @@ async def test_mobile_finalize_converts_internal_failures_to_deep_link_error():
 
     response = await auth_routes.finalize_mobile_google_oauth(
         MOBILE_CALLBACK,
-        {"id": 1},
+        Principal(user_id=1, transport="session"),
         FailingDatabase(),
     )
 
