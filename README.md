@@ -97,7 +97,9 @@ uv run python scripts/import_lesson_catalog.py "C:\path\to\index.json"
 (для dev-збірки дозволено `exp+movaquest://auth/callback`). Google повертає користувача на штатний backend callback,
 який завершує web-сесію у системному браузері; backend перенаправляє на deep link з одноразовим кодом на 60 секунд.
 Застосунок обмінює його через `POST /api/v1/auth/oauth/exchange` з `X-Client: mobile` і тілом `{"code":"…"}`.
-Google redirect URI не змінюється. Помилки OAuth від callback поки ведуть на стандартний frontend redirect.
+Для Google Web-клієнта мають бути зареєстровані обидва callback URI: доменний
+`https://movaquest.biz.ua/api/v1/auth/oauth/callback/google` і Render
+`https://backend-hb2j.onrender.com/api/v1/auth/oauth/callback/google`.
 
 Адмінпанель і керування користувачами вже реалізовані. Для production панель монтується тільки коли задані
 `ADMIN_ENABLED=true`, `ADMIN_USERNAME` та сильний `ADMIN_PASSWORD`; URL за замовчуванням — `/admin`.

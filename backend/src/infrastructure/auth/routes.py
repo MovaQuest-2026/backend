@@ -18,7 +18,7 @@ import hashlib
 import secrets
 from datetime import UTC, datetime, timedelta
 from typing import Annotated, Any, cast
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urlencode, urlsplit
 
 from crudauth import Principal
 from crudauth.account import build_account_router
@@ -34,6 +34,7 @@ from fastapi.routing import APIRoute
 from pydantic import BaseModel
 from sqlalchemy import delete, select, update
 
+from ...modules.common.utils.error_handler import generate_support_id
 from ...modules.user.crud import crud_users
 from ...modules.user.mobile_tokens import MobileOAuthCode, MobileRefreshToken
 from ...wiring.settings import settings
@@ -144,21 +145,28 @@ async def finalize_mobile_google_oauth(
 ) -> RedirectResponse:
     """Issue a 60-second exchange code for the browser session and return to the app."""
     _validate_mobile_redirect_uri(redirect_uri)
-    now = datetime.now(UTC)
-    await db.execute(delete(MobileOAuthCode).where(MobileOAuthCode.expires_at <= now))
-    code = secrets.token_urlsafe(32)
-    db.add(
-        MobileOAuthCode(
-            user_id=int(current_user["id"]),
-            code_hash=_credential_hash(code),
-            expires_at=now + timedelta(seconds=60),
+    try:
+        now = datetime.now(UTC)
+        await db.execute(delete(MobileOAuthCode).where(MobileOAuthCode.expires_at <= now))
+        code = secrets.token_urlsafe(32)
+        db.add(
+            MobileOAuthCode(
+                user_id=int(current_user["id"]),
+                code_hash=_credential_hash(code),
+                expires_at=now + timedelta(seconds=60),
+            )
         )
-    )
-    await db.commit()
-    return RedirectResponse(
-        url=f"{redirect_uri}?code={quote(code, safe='')}",
-        status_code=status.HTTP_307_TEMPORARY_REDIRECT,
-    )
+        await db.commit()
+    except Exception:
+        try:
+            await db.rollback()
+        except Exception:
+            logger.exception("Mobile OAuth finalization rollback failed")
+        support_id = generate_support_id()
+        logger.exception("Mobile OAuth finalization failed [%s]", support_id)
+        return _mobile_oauth_redirect(redirect_uri, error="oauth_failed")
+
+    return _mobile_oauth_redirect(redirect_uri, code=code)
 
 
 @router.post("/oauth/exchange", summary="Exchange mobile OAuth code for tokens")
@@ -221,6 +229,18 @@ def _validate_mobile_redirect_uri(value: str) -> None:
         or parsed.fragment
     ):
         raise ForbiddenException("Mobile OAuth redirect URI is not allowed")
+
+
+def _mobile_oauth_redirect(redirect_uri: str, *, code: str | None = None, error: str | None = None) -> RedirectResponse:
+    """Return the app callback with exactly one OAuth result parameter."""
+    if (code is None) == (error is None):
+        raise ValueError("Exactly one mobile OAuth result must be provided")
+
+    parameter = {"code": code} if code is not None else {"error": error}
+    return RedirectResponse(
+        url=f"{redirect_uri}?{urlencode(parameter)}",
+        status_code=status.HTTP_307_TEMPORARY_REDIRECT,
+    )
 
 
 root_routers: tuple[APIRouter, ...] = (

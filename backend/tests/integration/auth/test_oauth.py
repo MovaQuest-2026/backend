@@ -10,6 +10,7 @@ from httpx import AsyncClient
 from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from src.infrastructure.auth import routes as auth_routes
 from src.infrastructure.auth.deps import REDIRECT_MAX_LENGTH
 from src.infrastructure.auth.setup import auth
 from src.infrastructure.config.settings import settings
@@ -22,6 +23,7 @@ pytestmark = pytest.mark.asyncio
 BASE = settings.OAUTH_REDIRECT_BASE_URL.rstrip("/")
 CALLBACK = f"{BASE}/api/v1/auth/oauth/callback/google"
 GITHUB_CALLBACK = f"{BASE}/api/v1/auth/oauth/callback/github"
+MOBILE_CALLBACK = "movaquest://auth/callback"
 
 
 def _stub_google(monkeypatch, profile: dict) -> None:
@@ -91,6 +93,82 @@ async def test_a_successful_callback_signs_the_user_in_and_returns_them(
     assert user.google_id == "google-123"
     check = await client.get("/api/v1/auth/check-auth")
     assert check.json()["authenticated"] is True
+
+
+async def test_mobile_google_callback_finalizes_and_exchanges_a_single_use_code(client: AsyncClient, monkeypatch):
+    """The native flow turns the browser session into one short-lived bearer-token exchange."""
+    _stub_google(
+        monkeypatch,
+        {
+            "sub": "google-mobile-123",
+            "email": "mobile@example.com",
+            "email_verified": True,
+            "name": "Mobile User",
+        },
+    )
+
+    started = await client.get(
+        "/api/v1/auth/oauth/mobile/google",
+        params={"redirect_uri": MOBILE_CALLBACK},
+        follow_redirects=False,
+    )
+    assert started.status_code == 307
+
+    authorize = await client.get(started.headers["location"], follow_redirects=False)
+    assert authorize.status_code == 307
+    state = parse_qs(urlparse(authorize.headers["location"]).query)["state"][0]
+
+    callback = await client.get(
+        "/api/v1/auth/oauth/callback/google",
+        params={"code": "the-code", "state": state},
+        follow_redirects=False,
+    )
+    assert callback.status_code == 307
+    assert "/api/v1/auth/oauth/mobile/finalize" in callback.headers["location"]
+
+    finalized = await client.get(callback.headers["location"], follow_redirects=False)
+    assert finalized.status_code == 307
+    deep_link = urlparse(finalized.headers["location"])
+    code = parse_qs(deep_link.query)["code"][0]
+    assert f"{deep_link.scheme}://{deep_link.netloc}{deep_link.path}" == MOBILE_CALLBACK
+
+    exchanged = await client.post(
+        "/api/v1/auth/oauth/exchange",
+        headers={"X-Client": "mobile"},
+        json={"code": code},
+    )
+    assert exchanged.status_code == 200
+    assert exchanged.json()["access_token"]
+    assert exchanged.json()["refresh_token"]
+
+    reused = await client.post(
+        "/api/v1/auth/oauth/exchange",
+        headers={"X-Client": "mobile"},
+        json={"code": code},
+    )
+    assert reused.status_code == 401
+
+
+async def test_mobile_finalize_converts_internal_failures_to_deep_link_error():
+    """A storage outage must close the native browser flow with an app-readable error."""
+
+    class FailingDatabase:
+        async def execute(self, statement):
+            raise RuntimeError("mobile oauth table is unavailable")
+
+        async def rollback(self):
+            return None
+
+    response = await auth_routes.finalize_mobile_google_oauth(
+        MOBILE_CALLBACK,
+        {"id": 1},
+        FailingDatabase(),
+    )
+
+    assert response.status_code == 307
+    location = urlparse(response.headers["location"])
+    assert f"{location.scheme}://{location.netloc}{location.path}" == MOBILE_CALLBACK
+    assert parse_qs(location.query) == {"error": ["oauth_failed"]}
 
 
 class TestWhatASignInWritesBack:
