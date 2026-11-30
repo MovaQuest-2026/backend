@@ -5,7 +5,7 @@ from typing import Annotated
 from fastapi import Depends
 
 from ...wiring.settings import settings
-from .service import DeepgramTranscriptionService
+from .service import DeepgramTranscriber, DeepgramTranscriptionService
 
 
 def get_deepgram_service() -> DeepgramTranscriptionService:
@@ -13,4 +13,4 @@ def get_deepgram_service() -> DeepgramTranscriptionService:
     return DeepgramTranscriptionService(settings)
 
 
-DeepgramServiceDep = Annotated[DeepgramTranscriptionService, Depends(get_deepgram_service)]
+DeepgramServiceDep = Annotated[DeepgramTranscriber, Depends(get_deepgram_service)]

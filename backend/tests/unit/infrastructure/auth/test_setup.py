@@ -219,7 +219,13 @@ class TestOAuthProviderSelection:
     def test_one_configured_provider_mounts_the_oauth_router(self, configured: dict[str, str]):
         _, paths = _oauth_routes(**{"OAUTH_GOOGLE_CLIENT_ID": "", "OAUTH_GOOGLE_CLIENT_SECRET": "", **configured})
 
-        assert paths == ["/api/v1/auth/oauth/{provider}", "/api/v1/auth/oauth/callback/{provider}"]
+        assert paths == [
+            "/api/v1/auth/oauth/{provider}",
+            "/api/v1/auth/oauth/callback/{provider}",
+            "/api/v1/auth/oauth/mobile/google",
+            "/api/v1/auth/oauth/mobile/finalize",
+            "/api/v1/auth/oauth/mobile/exchange",
+        ]
 
 
 class TestNewUserFields:

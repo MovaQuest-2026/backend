@@ -7,6 +7,7 @@ Create Date: 2026-11-29
 
 from collections.abc import Sequence
 from datetime import UTC, date, datetime
+from typing import Any
 
 import sqlalchemy as sa
 from alembic import op
@@ -39,7 +40,7 @@ def upgrade() -> None:
     )
     now = datetime.now(UTC)
 
-    rows = [
+    rows: list[dict[str, Any]] = [
         {
             "slug": "breaking-bad",
             "title_es": "Español con Breaking Bad",
@@ -225,9 +226,9 @@ def upgrade() -> None:
             "title_es": "Moverse por Madrid",
             "title_en": "Getting around Madrid",
             "title_uk": "Як пересуватися Мадридом",
-                "description_es": (
-                    "Una madrileña da consejos rápidos de transporte. Completa las palabras y responde a su pregunta."
-                ),
+            "description_es": (
+                "Una madrileña da consejos rápidos de transporte. Completa las palabras y responde a su pregunta."
+            ),
             "description_en": "A local shares quick transport tips. Fill in the words and answer her question.",
             "description_uk": "Місцева ділиться порадами про транспорт. Доповніть слова й дайте відповідь на її запитання.",
             "level": "A2",

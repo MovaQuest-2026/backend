@@ -125,7 +125,11 @@ def _with_the_redirect_guard(source: APIRouter) -> APIRouter:
     return guarded
 
 
-mobile_oauth_router = APIRouter(prefix=f"{settings.API_PREFIX}/v1/auth/oauth/mobile", tags=["Authentication"])
+mobile_oauth_router = APIRouter(
+    prefix=f"{settings.API_PREFIX}/v1/auth/oauth/mobile",
+    tags=["Authentication"],
+    dependencies=[Depends(body_a_database_can_hold), Depends(a_redirect_a_link_can_carry)],
+)
 
 
 @mobile_oauth_router.get("/google", summary="Start Google sign-in for the mobile app")
@@ -169,7 +173,11 @@ async def finalize_mobile_google_oauth(
     return _mobile_oauth_redirect(redirect_uri, code=code)
 
 
-@router.post("/oauth/exchange", summary="Exchange mobile OAuth code for tokens")
+@router.post(
+    "/oauth/exchange",
+    dependencies=[Depends(body_a_database_can_hold), Depends(a_redirect_a_link_can_carry)],
+    summary="Exchange mobile OAuth code for tokens",
+)
 @mobile_oauth_router.post("/exchange", summary="Exchange mobile OAuth code for tokens")
 async def exchange_mobile_oauth_code(
     payload: MobileOAuthExchangeRequest,
@@ -326,6 +334,7 @@ async def login(
 
 @router.post(
     "/logout",
+    dependencies=[Depends(body_a_database_can_hold), Depends(a_redirect_a_link_can_carry)],
     response_model=None,
     summary="User Logout",
     description="""
@@ -374,7 +383,11 @@ async def logout(
     return {"message": "Logged out successfully"}
 
 
-@router.post("/refresh", summary="Rotate mobile refresh token")
+@router.post(
+    "/refresh",
+    dependencies=[Depends(body_a_database_can_hold), Depends(a_redirect_a_link_can_carry)],
+    summary="Rotate mobile refresh token",
+)
 async def refresh_mobile_tokens(payload: MobileRefreshRequest, db: AsyncSessionDep) -> dict[str, Any]:
     """Validate and atomically consume one refresh token before issuing its replacement."""
     now = datetime.now(UTC)

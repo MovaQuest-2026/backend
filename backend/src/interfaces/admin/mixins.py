@@ -43,6 +43,7 @@ async def admin_session(session_maker: Any, **kwargs: Any) -> AsyncIterator[Any]
     with session as managed:
         yield managed
 
+
 SPREADSHEET_FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
 NUMERIC_CELL_TYPES = (int, float, Decimal, date, time, timedelta)
 AUDIT_REDACTED_FIELDS = frozenset(
@@ -267,10 +268,10 @@ def _safe_value(field: str, value: Any) -> Any:
         return "[REDACTED]"
     if isinstance(value, bytes):
         return f"[BINARY:{len(value)} bytes]"
-    if isinstance(value, timedelta):
-        return str(value)
     if isinstance(value, (date, time)):
         return value.isoformat()
+    if isinstance(value, timedelta):
+        return str(value)
     if hasattr(value, "isoformat"):
         return value.isoformat()
     if isinstance(value, (str, int, float, bool)) or value is None:

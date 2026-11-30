@@ -1,5 +1,6 @@
 """Validation tests for the public transcription contract."""
 
+from collections.abc import Sequence
 from io import BytesIO
 
 import pytest
@@ -29,8 +30,8 @@ class StubDeepgramService:
             words=[DeepgramWord("hola", 0, 0.5, 0.9)],
         )
 
-    async def transcribe(self, audio: bytes, content_type: str, keyterms: list[str]) -> DeepgramTranscription:
-        self.keyterms = keyterms
+    async def transcribe(self, audio: bytes, content_type: str, keyterms: Sequence[str]) -> DeepgramTranscription:
+        self.keyterms = list(keyterms)
         assert audio == b"audio"
         assert content_type == "audio/webm"
         return self.result
@@ -77,7 +78,7 @@ async def test_route_rejects_audio_over_the_configured_limit(monkeypatch):
 
 async def test_route_maps_provider_failures_to_http_errors():
     class FailingService(StubDeepgramService):
-        async def transcribe(self, audio: bytes, content_type: str, keyterms: list[str]) -> DeepgramTranscription:
+        async def transcribe(self, audio: bytes, content_type: str, keyterms: Sequence[str]) -> DeepgramTranscription:
             raise DeepgramUpstreamError("provider failed", status_code=502)
 
     with pytest.raises(HTTPException) as raised:

@@ -2,7 +2,7 @@
 
 from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Any
+from typing import Any, Protocol
 
 import httpx
 
@@ -30,6 +30,18 @@ class DeepgramTranscription:
     model: str
     language: str
     words: list[DeepgramWord]
+
+
+class DeepgramTranscriber(Protocol):
+    """The narrow provider contract required by the transcription route."""
+
+    async def transcribe(
+        self,
+        audio: bytes,
+        content_type: str,
+        keyterms: Sequence[str],
+    ) -> DeepgramTranscription:
+        """Transcribe audio and return the normalized provider response."""
 
 
 class DeepgramTranscriptionService:
