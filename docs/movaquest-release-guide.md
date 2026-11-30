@@ -43,13 +43,15 @@
 ```dotenv
 OAUTH_GOOGLE_CLIENT_ID=<Web OAuth client ID>
 OAUTH_GOOGLE_CLIENT_SECRET=<Web OAuth client secret>
-OAUTH_REDIRECT_BASE_URL=https://<render-service>.onrender.com
-OAUTH_ALLOWED_BASE_URLS=https://<render-service>.onrender.com
-FRONTEND_URL=https://<frontend-host>
-FRONTEND_ALLOWED_URLS=https://<frontend-host>
+OAUTH_REDIRECT_BASE_URL=https://backend-hb2j.onrender.com
+OAUTH_ALLOWED_BASE_URLS=https://backend-hb2j.onrender.com,https://movaquest.biz.ua
+FRONTEND_URL=https://movaquest.biz.ua
+FRONTEND_ALLOWED_URLS=https://movaquest.biz.ua
 ```
 
-`OAUTH_REDIRECT_BASE_URL` має бути origin бекенду, без `/api/...` шляху. Повний Google callback складається з цього origin і маршруту `/api/v1/auth/oauth/callback/google`. Якщо OAuth запити проходять через додатковий proxy/custom domain, додати тільки реальні callback origins до `OAUTH_ALLOWED_BASE_URLS`.
+`OAUTH_REDIRECT_BASE_URL` має бути origin бекенду, без `/api/...` шляху. Повний Google callback складається з цього origin і маршруту `/api/v1/auth/oauth/callback/google`. У Google Cloud Web-клієнті зареєструвати обидва повні URI:
+`https://backend-hb2j.onrender.com/api/v1/auth/oauth/callback/google` і
+`https://movaquest.biz.ua/api/v1/auth/oauth/callback/google`. Якщо OAuth запити проходять через додатковий proxy/custom domain, додати тільки реальні callback origins до `OAUTH_ALLOWED_BASE_URLS`.
 
 Для адмінпанелі:
 
@@ -194,7 +196,7 @@ Content-Type: application/json
 
 5. Відповідь містить ті самі `access_token`, `refresh_token`, `token_type`, `expires_in`, що й mobile password login.
 
-Точний frontend callback scheme має бути зареєстрований у Android app config. Перевірити, що застосунок відкриває тільки дозволений callback URI. Невдалий Google OAuth поки перенаправляється на `FRONTEND_URL` з помилкою, а не у deep link; перед релізом треба вирішити, чи фронтенду потрібен мобільний error callback.
+Точний frontend callback scheme має бути зареєстрований у Android app config. Перевірити, що застосунок відкриває тільки дозволений callback URI. Невдалий mobile Google OAuth перенаправляється на app deep link з `error=oauth_failed`; веб-помилки callback перенаправляються на `FRONTEND_URL`, який у production має бути `https://movaquest.biz.ua`.
 
 ## 7. Доробити Deepgram pronunciation feedback
 
