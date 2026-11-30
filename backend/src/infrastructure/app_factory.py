@@ -122,9 +122,7 @@ def create_application(
         enable_docs_in_production if enable_docs_in_production is not None else settings.ENABLE_DOCS_IN_PRODUCTION
     )
     _public_docs_in_production = (
-        public_docs_in_production
-        if public_docs_in_production is not None
-        else settings.PUBLIC_DOCS_IN_PRODUCTION
+        public_docs_in_production if public_docs_in_production is not None else settings.PUBLIC_DOCS_IN_PRODUCTION
     )
     _enable_gzip = enable_gzip if enable_gzip is not None else settings.GZIP_ENABLED
     _openapi_prefix = openapi_prefix if openapi_prefix is not None else settings.OPENAPI_PREFIX

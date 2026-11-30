@@ -61,11 +61,7 @@ def _active_response(row: ActiveLessonModel | ActiveLesson) -> ActiveLessonRespo
 
 async def _progress(db: AsyncSessionDep, user_id: int) -> ProgressResponse:
     result_rows = list(
-        (
-            await db.execute(
-                select(LessonResult).where(LessonResult.account_id == user_id).order_by(LessonResult.lesson_id)
-            )
-        )
+        (await db.execute(select(LessonResult).where(LessonResult.account_id == user_id).order_by(LessonResult.lesson_id)))
         .scalars()
         .all()
     )
@@ -81,9 +77,7 @@ async def _progress(db: AsyncSessionDep, user_id: int) -> ProgressResponse:
     active_rows = list(
         (
             await db.execute(
-                select(ActiveLessonModel)
-                .where(ActiveLessonModel.account_id == user_id)
-                .order_by(ActiveLessonModel.lesson_id)
+                select(ActiveLessonModel).where(ActiveLessonModel.account_id == user_id).order_by(ActiveLessonModel.lesson_id)
             )
         )
         .scalars()
@@ -98,7 +92,7 @@ async def _progress(db: AsyncSessionDep, user_id: int) -> ProgressResponse:
         for row in active_rows
         if row.lesson_id not in completed or _utc(row.client_updated_at) > completed[row.lesson_id].completed_at
     }
-    return ProgressResponse(completedLessons=completed, learnedWords=learned, activeLessons=active)
+    return ProgressResponse(completed_lessons=completed, learned_words=learned, active_lessons=active)
 
 
 @router.get("", response_model=ProgressResponse, summary="Get my lesson progress")
@@ -115,9 +109,7 @@ async def save_lesson_result(
 ) -> CompletedLesson:
     user_id = int(current_user["id"])
     completed_at = _server_timestamp(payload.completed_at)
-    row = await db.scalar(
-        select(LessonResult).where(LessonResult.account_id == user_id, LessonResult.lesson_id == lesson_id)
-    )
+    row = await db.scalar(select(LessonResult).where(LessonResult.account_id == user_id, LessonResult.lesson_id == lesson_id))
     if row is None:
         row = LessonResult(
             account_id=user_id,

@@ -1,5 +1,7 @@
 """Provider-facing Deepgram tests using an in-memory HTTP transport."""
 
+from typing import Any
+
 import httpx
 import pytest
 
@@ -14,8 +16,8 @@ from src.infrastructure.deepgram.settings import DeepgramSettings
 pytestmark = pytest.mark.asyncio
 
 
-def _settings(**overrides: object) -> DeepgramSettings:
-    values: dict[str, object] = {
+def _settings(**overrides: Any) -> DeepgramSettings:
+    values: dict[str, Any] = {
         "DEEPGRAM_API_KEY": "test-deepgram-key",
         "DEEPGRAM_API_URL": "https://deepgram.test",
         "DEEPGRAM_TIMEOUT_SECONDS": 1,

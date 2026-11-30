@@ -500,7 +500,7 @@ def _wiring_transports(chosen: set[str]) -> str:
     if "accounts" not in chosen:
         return f"{docstring}from crudauth import Transport\n\nEXTRA_TRANSPORTS: tuple[Transport, ...] = ()\n"
 
-    transports = ["BearerTransport(access_ttl=3600, refresh_ttl_days=60, refresh=\"body\")"]
+    transports = ['BearerTransport(access_ttl=3600, refresh_ttl_days=60, refresh="body")']
     imports = ["from crudauth import BearerTransport, Transport"]
     if "api_keys" in chosen:
         imports.append("from ..modules.api_keys.transport import APIKeyTransport")

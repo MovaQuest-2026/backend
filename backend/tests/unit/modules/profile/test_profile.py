@@ -1,6 +1,5 @@
 """Tests for onboarding profile validation and persistence."""
 
-
 import pytest
 from pydantic import ValidationError
 from sqlalchemy import create_engine
@@ -26,14 +25,14 @@ def profile_db():
 
 
 def test_profile_fields_trim_goal_and_reject_invalid_values():
-    profile = ProfileFields(interfaceLanguage="uk", level="B1", goal="  travel  ")
+    profile = ProfileFields(interface_language="uk", level="B1", goal="  travel  ")
     assert profile.goal == "travel"
 
     with pytest.raises(ValidationError):
-        ProfileFields(interfaceLanguage="de", level="B1", goal="travel")
+        ProfileFields(interface_language="de", level="B1", goal="travel")
 
     with pytest.raises(ValidationError):
-        ProfileFields(interfaceLanguage="uk", level="C1", goal="travel")
+        ProfileFields(interface_language="uk", level="C1", goal="travel")
 
 
 def test_profile_patch_rejects_explicit_null():
@@ -47,7 +46,7 @@ async def test_profile_lifecycle_and_missing_profile(profile_db: DatabaseSession
     assert missing.value.status_code == 404
 
     saved = await save_profile(
-        ProfileFields(interfaceLanguage="uk", level="A1", goal="  travel  "),
+        ProfileFields(interface_language="uk", level="A1", goal="  travel  "),
         {"id": 1},
         profile_db,
     )

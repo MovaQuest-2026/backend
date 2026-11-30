@@ -126,7 +126,9 @@ async def get_lesson_comments(
     """Return newest comments first, using the last comment id as an opaque cursor."""
     cursor_id = _parse_cursor(cursor)
     statement = (
-        select(LessonComment,)
+        select(
+            LessonComment,
+        )
         .where(LessonComment.lesson_id == lesson_id, LessonComment.is_hidden.is_(False))
         .order_by(LessonComment.id.desc())
         .limit(limit + 1)
@@ -138,10 +140,7 @@ async def get_lesson_comments(
     has_more = len(comments) > limit
     comments = comments[:limit]
     user_names = await _user_names(db, {comment.user_id for comment in comments})
-    items = [
-        _comment_response(comment, user_names.get(comment.user_id, "User"), current_user)
-        for comment in comments
-    ]
+    items = [_comment_response(comment, user_names.get(comment.user_id, "User"), current_user) for comment in comments]
     return CommentsResponse.model_validate(
         {"items": items, "nextCursor": str(comments[-1].id) if has_more and comments else None}
     )
@@ -195,9 +194,7 @@ async def report_comment(
         # A duplicate report is idempotent and cannot increase the moderation count.
         await db.rollback()
 
-    reports = await db.scalar(
-        select(func.count(LessonCommentReport.id)).where(LessonCommentReport.comment_id == comment_id)
-    )
+    reports = await db.scalar(select(func.count(LessonCommentReport.id)).where(LessonCommentReport.comment_id == comment_id))
     if int(reports or 0) >= 3:
         await db.execute(
             update(LessonComment)

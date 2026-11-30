@@ -79,10 +79,10 @@ def _lesson_response(lesson: Lesson) -> LessonResponse:
 async def list_lessons(db: AsyncSessionDep) -> list[LessonResponse]:
     """Return the lesson catalog in the same shape the mobile frontend already consumes."""
     lessons = (
-        await db.execute(
-            select(Lesson).order_by(Lesson.pinned.desc(), Lesson.added_at.desc(), Lesson.slug.asc())
-        )
-    ).scalars().all()
+        (await db.execute(select(Lesson).order_by(Lesson.pinned.desc(), Lesson.added_at.desc(), Lesson.slug.asc())))
+        .scalars()
+        .all()
+    )
     return [_lesson_response(lesson) for lesson in lessons]
 
 

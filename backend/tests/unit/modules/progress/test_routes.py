@@ -31,20 +31,18 @@ def progress_db():
 async def test_import_merges_best_result_words_and_ignores_stale_active(progress_db: DatabaseSession):
     now = datetime.now(UTC)
     first = Progress(
-        completedLessons={
-            "hola": CompletedLesson(
-                outcome="partial", correct=1, total=3, completedAt=now - timedelta(seconds=2)
-            )
+        completed_lessons={
+            "hola": CompletedLesson(outcome="partial", correct=1, total=3, completed_at=now - timedelta(seconds=2))
         },
-        learnedWords={"hola": ["día"]},
-        activeLessons={"hola": ActiveLesson(machine={"status": "paused"}, updatedAt=now - timedelta(seconds=1))},
+        learned_words={"hola": ["día"]},
+        active_lessons={"hola": ActiveLesson(machine={"status": "paused"}, updated_at=now - timedelta(seconds=1))},
     )
     await import_progress(first, {"id": 1}, progress_db)
 
     second = Progress(
-        completedLessons={"hola": CompletedLesson(outcome="perfect", correct=3, total=3, completedAt=now)},
-        learnedWords={"hola": ["día", "café"]},
-        activeLessons={},
+        completed_lessons={"hola": CompletedLesson(outcome="perfect", correct=3, total=3, completed_at=now)},
+        learned_words={"hola": ["día", "café"]},
+        active_lessons={},
     )
     merged = await import_progress(second, {"id": 1}, progress_db)
     assert merged.completed_lessons["hola"].correct == 3
@@ -52,7 +50,7 @@ async def test_import_merges_best_result_words_and_ignores_stale_active(progress
 
     await save_active_lesson(
         "hola",
-        ActiveLesson(machine={"status": "stale"}, updatedAt=now - timedelta(seconds=1)),
+        ActiveLesson(machine={"status": "stale"}, updated_at=now - timedelta(seconds=1)),
         {"id": 1},
         progress_db,
     )
@@ -61,7 +59,7 @@ async def test_import_merges_best_result_words_and_ignores_stale_active(progress
 
 
 async def test_import_accepts_empty_maps_and_naive_database_timestamps(progress_db: DatabaseSession):
-    empty = Progress(completedLessons={}, learnedWords={}, activeLessons={})
+    empty = Progress(completed_lessons={}, learned_words={}, active_lessons={})
     merged = await import_progress(empty, {"id": 1}, progress_db)
     assert merged.completed_lessons == {}
     assert merged.learned_words == {}

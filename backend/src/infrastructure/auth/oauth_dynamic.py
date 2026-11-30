@@ -153,11 +153,11 @@ class RequestAwareProviderMixin:
         provider.redirect_uri = f"{origin}{callback_path}"
         return provider
 
-    def get_authorization_url(self, *args, **kwargs):  # type: ignore[no-untyped-def]
+    def get_authorization_url(self, *args, **kwargs):
         provider = self._for_current_request()
         return AbstractOAuthProvider.get_authorization_url(provider, *args, **kwargs)
 
-    async def exchange_code(self, *args, **kwargs):  # type: ignore[no-untyped-def]
+    async def exchange_code(self, *args, **kwargs):
         provider = self._for_current_request()
         return await AbstractOAuthProvider.exchange_code(provider, *args, **kwargs)
 
