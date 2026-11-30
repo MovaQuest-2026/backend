@@ -144,7 +144,7 @@ async def start_mobile_google_oauth(redirect_uri: str) -> RedirectResponse:
 @mobile_oauth_router.get("/finalize", include_in_schema=False)
 async def finalize_mobile_google_oauth(
     redirect_uri: str,
-    current_user: Annotated[dict[str, Any], Depends(crud_auth.current_user(transport="session"))],
+    principal: Annotated[Principal, Depends(get_session_principal)],
     db: AsyncSessionDep,
 ) -> RedirectResponse:
     """Issue a 60-second exchange code for the browser session and return to the app."""
@@ -155,7 +155,7 @@ async def finalize_mobile_google_oauth(
         code = secrets.token_urlsafe(32)
         db.add(
             MobileOAuthCode(
-                user_id=int(current_user["id"]),
+                user_id=int(principal.user_id),
                 code_hash=_credential_hash(code),
                 expires_at=now + timedelta(seconds=60),
             )
