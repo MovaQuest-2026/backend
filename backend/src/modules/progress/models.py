@@ -40,6 +40,8 @@ class LearnedWord(Base):
     lesson_id: Mapped[str] = mapped_column(String(64), nullable=False)
     gap_id: Mapped[str] = mapped_column(String(64), nullable=False)
     learned_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    practice_count: Mapped[int] = mapped_column(Integer, nullable=False, default=1, server_default="1")
+    last_practiced_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True, default=None)
 
     __table_args__ = (
         PrimaryKeyConstraint("account_id", "lesson_id", "gap_id", name="pk_learned_words"),

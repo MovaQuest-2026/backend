@@ -39,6 +39,7 @@ FEATURES: dict[str, Feature] = {
         paths=(
             "backend/src/infrastructure/auth",
             "backend/src/modules/user",
+            "backend/src/infrastructure/content/routes.py",
             "backend/scripts/create_first_superuser.py",
             "backend/scripts/canonicalize_emails.py",
             "backend/scripts/unlock_account.py",
@@ -115,13 +116,13 @@ FEATURES: dict[str, Feature] = {
             "backend/src/modules/audit_log",
             "backend/tests/unit/interfaces/admin",
             "backend/src/wiring/admin.py",
+            "backend/src/modules/content/admin.py",
         ),
         combination_paths={
             "accounts": (
                 "backend/src/modules/user/admin.py",
                 "backend/tests/unit/modules/user/test_admin.py",
             ),
-            "content": ("backend/src/modules/content/admin.py",),
             "tiers": (
                 "backend/src/modules/tier/admin.py",
                 "backend/tests/unit/modules/tier/test_admin.py",
@@ -174,6 +175,12 @@ FEATURES: dict[str, Feature] = {
             "backend/tests/unit/modules/profile",
         ),
     ),
+    "dictionary": Feature(
+        paths=(
+            "backend/src/modules/dictionary",
+            "backend/tests/unit/modules/dictionary",
+        ),
+    ),
 }
 
 REQUIRES = {
@@ -187,6 +194,7 @@ REQUIRES = {
     "social": ("accounts", "ratelimit"),
     "progress": ("accounts", "ratelimit"),
     "profile": ("accounts", "ratelimit"),
+    "dictionary": ("accounts", "ratelimit", "progress"),
 }
 
 PRESETS: dict[str, tuple[str, ...]] = {
@@ -353,6 +361,9 @@ def _wiring_app(chosen: set[str]) -> str:
     if "progress" in chosen:
         imports.append("from ..modules.progress.routes import router as progress_router")
         collection_mounts.append('RouterMount(progress_router, "", throttled=True)')
+    if "dictionary" in chosen:
+        imports.append("from ..modules.dictionary.routes import router as dictionary_router")
+        collection_mounts.append('RouterMount(dictionary_router, "", throttled=True)')
     if "profile" in chosen:
         imports.append("from ..modules.profile.routes import router as profile_router")
         collection_mounts.append('RouterMount(profile_router, "", throttled=True)')
