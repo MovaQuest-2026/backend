@@ -68,6 +68,7 @@ async def _active_user(db: Any, user_id: int) -> User | None:
     """Load the ORM user crudauth needs for bearer and refresh token issuance."""
     return cast(User | None, await db.scalar(select(User).where(User.id == user_id, User.is_deleted.is_(False))))
 
+
 _password_budget = crud_auth.rate_limit(PASSWORD_ATTEMPT_ACTION, key=KeyBy.USER)
 
 
