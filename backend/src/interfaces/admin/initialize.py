@@ -1,5 +1,7 @@
 """SQLAdmin interface initialization."""
 
+from pathlib import Path
+
 from fastapi import FastAPI
 from sqladmin import Admin
 
@@ -45,6 +47,7 @@ def create_admin_interface(app: FastAPI) -> Admin | None:
         authentication_backend=authentication_backend,
         base_url=base_url,
         title="Admin",
+        templates_dir=str(Path(__file__).resolve().parents[3] / "templates"),
     )
 
     for view in ADMIN_VIEWS:

@@ -24,6 +24,7 @@ from ..interfaces.admin.initialize import install as admin_install
 from ..modules.api_keys.install import install as api_keys_install
 from ..modules.api_keys.routes import router as api_keys_router
 from ..modules.dictionary.routes import router as dictionary_router
+from ..modules.marketing.routes import router as marketing_router
 from ..modules.profile.routes import router as profile_router
 from ..modules.progress.routes import router as progress_router
 from ..modules.rate_limit.routes import router as rate_limits_router
@@ -50,6 +51,7 @@ ROUTER_MOUNTS: tuple[RouterMount, ...] = (
     RouterMount(dictionary_router, "", throttled=True),
     RouterMount(profile_router, "", throttled=True),
     RouterMount(social_router, "", throttled=True),
+    RouterMount(marketing_router, "/marketing", throttled=True),
     RouterMount(permissions_router, "/permissions", throttled=True),
     RouterMount(roles_router, "/roles", throttled=True),
 )

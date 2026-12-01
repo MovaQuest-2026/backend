@@ -1,0 +1,99 @@
+{% extends "sqladmin/layout.html" %}
+
+{% block content_header %}
+<div class="row align-items-center">
+  <div class="col">
+    <h2 class="page-title">Marketing Analytics</h2>
+    <div class="page-pretitle">{{ overview.start_date }} → {{ overview.end_date }}</div>
+  </div>
+  <div class="col-auto">
+    <form method="get" class="d-flex gap-2 align-items-center">
+      <label for="days" class="text-muted">Period</label>
+      <select id="days" name="days" class="form-select" onchange="this.form.submit()">
+        {% for option in [7, 30, 90, 365] %}
+        <option value="{{ option }}" {% if overview.days == option %}selected{% endif %}>{{ option }} days</option>
+        {% endfor %}
+      </select>
+      <label class="form-check form-switch mb-0">
+        <input class="form-check-input" type="checkbox" name="include_internal" value="true" {% if overview.include_internal %}checked{% endif %} onchange="this.form.submit()">
+        <span class="form-check-label">Internal</span>
+      </label>
+    </form>
+  </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="col-12">
+  <div class="alert alert-info">
+    Events are stored only after the website sends <code>consent_granted=true</code>. Internal traffic is excluded by default.
+  </div>
+</div>
+
+{% for label, value in [
+  ("Events", overview.total_events),
+  ("Visitors", overview.unique_visitors),
+  ("Sessions", overview.unique_sessions),
+  ("Landing views", overview.landing_views),
+  ("Activated sessions", overview.activated_sessions),
+  ("Signups", overview.signups),
+  ("Activation rate", overview.activation_rate ~ "%")
+] %}
+<div class="col-sm-6 col-lg-3">
+  <div class="card card-sm">
+    <div class="card-body">
+      <div class="text-muted">{{ label }}</div>
+      <div class="h2 mb-0">{{ value }}</div>
+    </div>
+  </div>
+</div>
+{% endfor %}
+
+<div class="col-lg-7">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Acquisition by source</h3></div>
+    <div class="table-responsive">
+      <table class="table table-vcenter card-table">
+        <thead><tr><th>Source</th><th>Medium</th><th>Campaign</th><th>Visits</th><th>Activated</th><th>Rate</th><th>Signups</th></tr></thead>
+        <tbody>
+        {% for row in overview.source_performance %}
+        <tr><td>{{ row.source }}</td><td>{{ row.medium }}</td><td>{{ row.campaign }}</td><td>{{ row.visits }}</td><td>{{ row.activated }}</td><td>{{ row.activation_rate }}%</td><td>{{ row.signups }}</td></tr>
+        {% else %}
+        <tr><td colspan="7" class="text-muted">No events for this period.</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="col-lg-5">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Retention</h3></div>
+    <div class="card-body">
+      <div class="row">
+        <div class="col"><div class="text-muted">D1</div><div class="h2">{{ overview.retention.d1_rate }}%</div><small class="text-muted">{{ overview.retention.d1_eligible }} eligible</small></div>
+        <div class="col"><div class="text-muted">D7</div><div class="h2">{{ overview.retention.d7_rate }}%</div><small class="text-muted">{{ overview.retention.d7_eligible }} eligible</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-lg-6">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Top events</h3></div>
+    <div class="table-responsive"><table class="table table-vcenter card-table"><thead><tr><th>Event</th><th>Count</th></tr></thead><tbody>
+      {% for row in overview.top_events %}<tr><td><code>{{ row.event_name }}</code></td><td>{{ row.events }}</td></tr>{% else %}<tr><td colspan="2" class="text-muted">No events for this period.</td></tr>{% endfor %}
+    </tbody></table></div>
+  </div>
+</div>
+
+<div class="col-lg-6">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Daily events</h3></div>
+    <div class="table-responsive"><table class="table table-vcenter card-table"><thead><tr><th>Date</th><th>Events</th></tr></thead><tbody>
+      {% for row in overview.daily_events %}<tr><td>{{ row.date }}</td><td>{{ row.events }}</td></tr>{% else %}<tr><td colspan="2" class="text-muted">No events for this period.</td></tr>{% endfor %}
+    </tbody></table></div>
+  </div>
+</div>
+{% endblock %}
