@@ -181,6 +181,14 @@ FEATURES: dict[str, Feature] = {
             "backend/tests/unit/modules/dictionary",
         ),
     ),
+    "marketing": Feature(
+        paths=(
+            "backend/src/modules/marketing",
+            "backend/templates/marketing_analytics.html",
+            "backend/tests/unit/modules/marketing",
+            "backend/tests/integration/api/v1/marketing",
+        ),
+    ),
 }
 
 REQUIRES = {
@@ -195,6 +203,7 @@ REQUIRES = {
     "progress": ("accounts", "ratelimit"),
     "profile": ("accounts", "ratelimit"),
     "dictionary": ("accounts", "ratelimit", "progress"),
+    "marketing": ("accounts", "ratelimit"),
 }
 
 PRESETS: dict[str, tuple[str, ...]] = {
@@ -370,6 +379,9 @@ def _wiring_app(chosen: set[str]) -> str:
     if "social" in chosen:
         imports.append("from ..modules.social.routes import router as social_router")
         collection_mounts.append('RouterMount(social_router, "", throttled=True)')
+    if "marketing" in chosen:
+        imports.append("from ..modules.marketing.routes import router as marketing_router")
+        collection_mounts.append('RouterMount(marketing_router, "/marketing", throttled=True)')
     if "rbac" in chosen:
         imports.append("from ..modules.role.routes import permissions_router, user_roles_router")
         imports.append("from ..modules.role.routes import router as roles_router")
@@ -575,6 +587,9 @@ def _wiring_admin(chosen: set[str]) -> str:
     if "admin" in chosen:
         views.append("AdminAuditLogAdmin")
         views.extend(["LessonAdmin", "MediaVideoAdmin"])
+    if {"admin", "marketing"} <= chosen:
+        imports.append("from ..modules.marketing.admin import MarketingAnalyticsAdmin")
+        views.append("MarketingAnalyticsAdmin")
     body = "(\n    " + ",\n    ".join(views) + ",\n)" if views else "()"
     return (
         '"""The model views the admin panel registers."""\n\n'
