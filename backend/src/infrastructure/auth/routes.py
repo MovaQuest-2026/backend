@@ -37,6 +37,7 @@ from sqlalchemy import delete, select, update
 from ...modules.common.utils.error_handler import generate_support_id
 from ...modules.user.crud import crud_users
 from ...modules.user.mobile_tokens import MobileOAuthCode, MobileRefreshToken
+from ...modules.user.models import User
 from ...wiring.settings import settings
 from ..dependencies import AsyncSessionDep
 from ..logging import get_logger
@@ -61,6 +62,11 @@ PASSWORD_ATTEMPT_ACTION = "change_password"
 
 MOBILE_ACCESS_TTL_SECONDS = 3600
 MOBILE_REFRESH_TTL_DAYS = 60
+
+
+async def _active_user(db: Any, user_id: int) -> User | None:
+    """Load the ORM user crudauth needs for bearer and refresh token issuance."""
+    return cast(User | None, await db.scalar(select(User).where(User.id == user_id, User.is_deleted.is_(False))))
 
 _password_budget = crud_auth.rate_limit(PASSWORD_ATTEMPT_ACTION, key=KeyBy.USER)
 
@@ -209,7 +215,7 @@ async def exchange_mobile_oauth_code(
     if consumed.rowcount != 1:
         await db.rollback()
         raise UnauthorizedException("Invalid or expired OAuth code")
-    user = await crud_users.get(db=db, id=code_row.user_id, is_deleted=False)
+    user = await _active_user(db, code_row.user_id)
     if user is None:
         await db.rollback()
         raise ForbiddenException("Account is inactive")
@@ -408,7 +414,7 @@ async def refresh_mobile_tokens(payload: MobileRefreshRequest, db: AsyncSessionD
     if token_row.user_id != user_id:
         raise UnauthorizedException("Invalid or expired refresh token")
 
-    user = await crud_users.get(db=db, id=user_id, is_deleted=False)
+    user = await _active_user(db, user_id)
     if user is None or claims.get("ver", 0) != crud_auth.repo.token_version(user):
         raise UnauthorizedException("Invalid or expired refresh token")
 
