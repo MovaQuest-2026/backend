@@ -155,7 +155,15 @@ async def mark_words_learned(
     for item in payload.items:
         key = (item.lesson_id, item.gap_id)
         if key not in existing:
-            db.add(LearnedWord(account_id=user_id, lesson_id=item.lesson_id, gap_id=item.gap_id, learned_at=now))
+            db.add(
+                LearnedWord(
+                    account_id=user_id,
+                    lesson_id=item.lesson_id,
+                    gap_id=item.gap_id,
+                    learned_at=now,
+                    last_practiced_at=now,
+                )
+            )
             existing.add(key)
     await db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
@@ -260,7 +268,15 @@ async def import_progress(
     for lesson_id, gap_ids in payload.learned_words.items():
         for gap_id in gap_ids:
             if (lesson_id, gap_id) not in existing_words:
-                db.add(LearnedWord(account_id=user_id, lesson_id=lesson_id, gap_id=gap_id, learned_at=now))
+                db.add(
+                    LearnedWord(
+                        account_id=user_id,
+                        lesson_id=lesson_id,
+                        gap_id=gap_id,
+                        learned_at=now,
+                        last_practiced_at=now,
+                    )
+                )
                 existing_words.add((lesson_id, gap_id))
 
     for lesson_id, incoming_active in payload.active_lessons.items():

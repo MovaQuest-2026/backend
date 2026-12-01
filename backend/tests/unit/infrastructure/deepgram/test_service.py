@@ -23,7 +23,7 @@ def _settings(**overrides: Any) -> DeepgramSettings:
         "DEEPGRAM_TIMEOUT_SECONDS": 1,
     }
     values.update(overrides)
-    return DeepgramSettings(**values)
+    return DeepgramSettings(**values)  # type: ignore[arg-type]
 
 
 async def test_transcription_sends_audio_and_repeated_keyterms():

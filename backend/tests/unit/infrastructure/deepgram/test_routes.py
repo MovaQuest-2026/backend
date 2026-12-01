@@ -52,7 +52,7 @@ async def test_keyterms_are_trimmed_and_deduplicated_case_insensitively():
 async def test_route_forwards_hints_and_returns_stable_contract():
     service = StubDeepgramService()
 
-    response = await transcribe_audio(_upload(), service, [" hola ", "HOLA", "viaje"])
+    response = await transcribe_audio(_upload(), service, [" hola ", "HOLA", "viaje"])  # type: ignore[arg-type]
 
     assert response.transcript == "hola"
     assert response.is_silent is False
@@ -62,7 +62,7 @@ async def test_route_forwards_hints_and_returns_stable_contract():
 
 async def test_route_rejects_non_audio_content_type():
     with pytest.raises(HTTPException) as raised:
-        await transcribe_audio(_upload(content_type="text/plain"), StubDeepgramService())
+        await transcribe_audio(_upload(content_type="text/plain"), StubDeepgramService())  # type: ignore[arg-type]
 
     assert raised.value.status_code == 415
 
@@ -71,7 +71,7 @@ async def test_route_rejects_audio_over_the_configured_limit(monkeypatch):
     monkeypatch.setattr(settings, "DEEPGRAM_MAX_AUDIO_BYTES", 4)
 
     with pytest.raises(HTTPException) as raised:
-        await transcribe_audio(_upload(content=b"12345"), StubDeepgramService())
+        await transcribe_audio(_upload(content=b"12345"), StubDeepgramService())  # type: ignore[arg-type]
 
     assert raised.value.status_code == 413
 
@@ -82,7 +82,7 @@ async def test_route_maps_provider_failures_to_http_errors():
             raise DeepgramUpstreamError("provider failed", status_code=502)
 
     with pytest.raises(HTTPException) as raised:
-        await transcribe_audio(_upload(), FailingService())
+        await transcribe_audio(_upload(), FailingService())  # type: ignore[arg-type]
 
     assert raised.value.status_code == 502
     assert raised.value.detail == "provider failed"
