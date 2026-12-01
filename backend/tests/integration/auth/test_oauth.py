@@ -142,6 +142,23 @@ async def test_mobile_google_callback_finalizes_and_exchanges_a_single_use_code(
     assert exchanged.json()["access_token"]
     assert exchanged.json()["refresh_token"]
 
+    client.cookies.clear()
+    me = await client.get(
+        "/api/v1/users/me",
+        headers={"Authorization": f"Bearer {exchanged.json()['access_token']}", "X-Client": "mobile"},
+    )
+    assert me.status_code == 200
+    assert me.json()["email"] == "mobile@example.com"
+
+    refreshed = await client.post(
+        "/api/v1/auth/refresh",
+        headers={"X-Client": "mobile"},
+        json={"refresh_token": exchanged.json()["refresh_token"]},
+    )
+    assert refreshed.status_code == 200
+    assert refreshed.json()["access_token"]
+    assert refreshed.json()["refresh_token"]
+
     reused = await client.post(
         "/api/v1/auth/oauth/exchange",
         headers={"X-Client": "mobile"},

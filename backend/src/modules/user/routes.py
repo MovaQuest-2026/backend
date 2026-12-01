@@ -14,6 +14,7 @@ from ...infrastructure.auth.deps import (
 )
 from ...infrastructure.auth.scope import carries_a_scope
 from ...infrastructure.auth.setup import session_transport
+from ...infrastructure.database.session import Base
 from ...infrastructure.dependencies import AsyncSessionDep
 from ..common.pagination import ItemsPerPageDep, PageDep
 from .dependencies import UserServiceDep
@@ -162,13 +163,11 @@ async def permanently_delete_my_account(current_user: CurrentUserDep, db: AsyncS
     if manager is not None:
         await manager.revoke_all(current_user["id"])
     # These legacy foreign keys do not declare ON DELETE CASCADE in the baseline migration.
-    try:
-        from ..api_keys.models import APIKey, KeyUsage  # type: ignore[import-untyped,unused-ignore]  # noqa: PLC0415
-    except ModuleNotFoundError:
-        pass
-    else:
-        await db.execute(delete(KeyUsage).where(KeyUsage.user_id == current_user["id"]))
-        await db.execute(delete(APIKey).where(APIKey.user_id == current_user["id"]))
+    # The tables are optional features, so only clean them up when their models are wired in.
+    for table_name in ("key_usage", "api_keys"):
+        table = Base.metadata.tables.get(table_name)
+        if table is not None:
+            await db.execute(delete(table).where(table.c.user_id == current_user["id"]))
     await db.execute(delete(User).where(User.id == current_user["id"]))
     await db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
