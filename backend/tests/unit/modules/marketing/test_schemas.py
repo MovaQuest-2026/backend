@@ -34,6 +34,12 @@ def test_unknown_event_name_is_rejected() -> None:
         MarketingEventCreate(**_event(event_name="made_up_event"))
 
 
+def test_gap_reached_event_is_accepted() -> None:
+    event = MarketingEventCreate(**_event(event_name="gap_reached"))
+
+    assert event.event_name.value == "gap_reached"
+
+
 def test_properties_cannot_be_unbounded() -> None:
     with pytest.raises(ValidationError, match="25 fields"):
         MarketingEventCreate(**_event(properties={str(index): index for index in range(26)}))

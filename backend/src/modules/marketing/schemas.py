@@ -13,6 +13,7 @@ class MarketingEventName(StrEnum):
 
     LANDING_VIEW = "landing_view"
     FIRST_VIDEO_START = "first_video_start"
+    GAP_REACHED = "gap_reached"
     MIC_PERMISSION_REQUESTED = "mic_permission_requested"
     MIC_PERMISSION_GRANTED = "mic_permission_granted"
     MIC_PERMISSION_DENIED = "mic_permission_denied"
