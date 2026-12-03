@@ -36,6 +36,7 @@ def test_the_image_carries_the_scripts_and_the_migrations():
     stage = _base_stage()
 
     assert "COPY backend/scripts ./scripts" in stage
+    assert "COPY backend/templates ./templates" in stage
     assert "COPY backend/migrations ./migrations" in stage
     assert "COPY backend/alembic.ini ." in stage
 

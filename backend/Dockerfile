@@ -38,6 +38,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 # Copy source code, with the migrations and their configuration the readiness check reads,
 # and the scripts an upgrade runs inside the container
 COPY backend/src ./src
+COPY backend/templates ./templates
 COPY backend/migrations ./migrations
 COPY backend/alembic.ini .
 COPY backend/scripts ./scripts
