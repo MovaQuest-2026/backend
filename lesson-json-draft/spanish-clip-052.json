@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-052",
+  "title": {
+    "es": "Escenas familiares 052",
+    "en": "Family scenes 052",
+    "uk": "Сімейні сцени 052"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-052/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-052/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.82,
+      "es": "¡Se acerca el día de la madre! ¡Ya vuelta! ¿Y ahí? No",
+      "tr": {
+        "en": "Mother's Day is coming! Back! And there? No",
+        "uk": "День матері наближається! назад! А там? немає"
+      }
+    },
+    {
+      "start": 4.82,
+      "end": 13.65,
+      "es": "buen día, mejor dicho un mal día ¿Ya estás en tu casa? No El guachimán se puso a contarme su triste",
+      "tr": {
+        "en": "good day, rather a bad day. Are you at home yet? No, the guachimán began to tell me his sad",
+        "uk": "добрий день, швидше поганий день. Ти вже вдома? Ні, гуачіман почав розповідати мені про свій сум"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "acerca",
+      "kind": "quiz",
+      "pauseAt": 4.72,
+      "context": "¡Se ___ el día de la madre! ¡Ya vuelta! ¿Y ahí? No",
+      "options": [
+        "acerca",
+        "madre",
+        "vuelta"
+      ],
+      "answer": "acerca",
+      "accept": [],
+      "translation": {
+        "en": "about",
+        "uk": "приблизно"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "buen",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ día, mejor dicho un mal día ¿Ya estás en tu casa? No El guachimán se puso a contarme su triste",
+      "options": [
+        "buen",
+        "acerca",
+        "madre"
+      ],
+      "answer": "buen",
+      "accept": [],
+      "translation": {
+        "en": "good",
+        "uk": "добре"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

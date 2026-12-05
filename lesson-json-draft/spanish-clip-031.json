@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-031",
+  "title": {
+    "es": "Conversaciones cotidianas 031",
+    "en": "Everyday conversations 031",
+    "uk": "Повсякденні розмови 031"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-031/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-031/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.4,
+      "es": "guacho El papá de mi papá ¡Ah, bueno! ¿Este es el baño, amigo?",
+      "tr": {
+        "en": "guacho My dad's dad Ah, well! Is this the bathroom, friend?",
+        "uk": "гуачо Тато мого тата А, добре! Це ванна, друже?"
+      }
+    },
+    {
+      "start": 4.4,
+      "end": 12.65,
+      "es": "¿Qué onda? ¿Qué onda? ¿Qué onda? El sim de crisis no, no me iba a agarrar Uy, es que le detonamos en la cama, amigo Che",
+      "tr": {
+        "en": "What's up? What's up? What's up? No, the crisis sim was not going to catch me. Oops, we detonated him in bed, friend Che.",
+        "uk": "Що там? Що там? Що там? Ні, симулятор кризи мене не спіймав. Ой, ми його підірвали в ліжку, друже Че."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "guacho",
+      "kind": "quiz",
+      "pauseAt": 4.3,
+      "context": "___ El papá de mi papá ¡Ah, bueno! ¿Este es el baño, amigo?",
+      "options": [
+        "guacho",
+        "papá",
+        "bueno"
+      ],
+      "answer": "guacho",
+      "accept": [],
+      "translation": {
+        "en": "guacho",
+        "uk": "гуачо"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "onda",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "¿Qué ___? ¿Qué onda? ¿Qué onda? El sim de crisis no, no me iba a agarrar Uy, es que le detonamos en la cama, amigo Che",
+      "options": [
+        "onda",
+        "guacho",
+        "papá"
+      ],
+      "answer": "onda",
+      "accept": [],
+      "translation": {
+        "en": "vibe",
+        "uk": "атмосфера"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

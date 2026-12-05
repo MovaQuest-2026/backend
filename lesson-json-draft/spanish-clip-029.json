@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-029",
+  "title": {
+    "es": "Conversaciones cotidianas 029",
+    "en": "Everyday conversations 029",
+    "uk": "Повсякденні розмови 029"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-029/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-029/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.23,
+      "es": "hoy en este podcast, Danielito Caos Nos vamos a hablar un poco de la subida repentina de R .T. No, bueno",
+      "tr": {
+        "en": "Today in this podcast, Danielito Caos We are going to talk a little about the sudden rise of R.T. No, well",
+        "uk": "Сьогодні в цьому подкасті Даніеліто Каос ми поговоримо трохи про раптове зростання R.T. Ні, добре"
+      }
+    },
+    {
+      "start": 5.23,
+      "end": 11.65,
+      "es": "¿qué vamos a hacer? No, yo no hablo Vamos a buscar un celular, amigo Vamos con el celu, vamos con el celu Bueno, vamos con el celu",
+      "tr": {
+        "en": "what are we going to do? No, I'm not talking. Let's go find a cell phone, friend. Let's go with the cell phone. Let's go with the cell phone. Well, let's go with the cell phone.",
+        "uk": "що ми будемо робити? Ні, я не розмовляю. Давай знайдемо мобільний телефон, друже. Давайте з мобільним телефоном. Давайте з мобільним телефоном. Ну, давайте з мобільним телефоном."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "podcast",
+      "kind": "quiz",
+      "pauseAt": 5.13,
+      "context": "hoy en este ___, Danielito Caos Nos vamos a hablar un poco de la subida repentina de R .T. No, bueno",
+      "options": [
+        "podcast",
+        "danielito",
+        "caos"
+      ],
+      "answer": "podcast",
+      "accept": [],
+      "translation": {
+        "en": "podcast",
+        "uk": "подкаст"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "vamos",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "¿qué ___ a hacer? No, yo no hablo Vamos a buscar un celular, amigo Vamos con el celu, vamos con el celu Bueno, vamos con el celu",
+      "options": [
+        "vamos",
+        "podcast",
+        "danielito"
+      ],
+      "answer": "vamos",
+      "accept": [],
+      "translation": {
+        "en": "come on",
+        "uk": "давай"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

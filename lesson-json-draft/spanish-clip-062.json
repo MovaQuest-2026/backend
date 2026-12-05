@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-062",
+  "title": {
+    "es": "Conversaciones sobre comida 062",
+    "en": "Food conversations 062",
+    "uk": "Розмови про їжу 062"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-062/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-062/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.52,
+      "es": "un montón ¿Queréis probarlas? Yo sí Si él come",
+      "tr": {
+        "en": "a lot. Do you want to try them? I do if he eats",
+        "uk": "багато. Хочете їх спробувати? Я роблю, якщо він їсть"
+      }
+    },
+    {
+      "start": 8.52,
+      "end": 13.65,
+      "es": "también Así se habla Terminé",
+      "tr": {
+        "en": "That's also how you speak I finished",
+        "uk": "Ви теж так говорите, я закінчив"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "montón",
+      "kind": "quiz",
+      "pauseAt": 8.42,
+      "context": "un ___ ¿Queréis probarlas? Yo sí Si él come",
+      "options": [
+        "montón",
+        "queréis",
+        "probarlas"
+      ],
+      "answer": "montón",
+      "accept": [],
+      "translation": {
+        "en": "lot",
+        "uk": "багато"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "también",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ Así se habla Terminé",
+      "options": [
+        "también",
+        "montón",
+        "queréis"
+      ],
+      "answer": "también",
+      "accept": [],
+      "translation": {
+        "en": "also",
+        "uk": "також"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

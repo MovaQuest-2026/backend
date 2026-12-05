@@ -1,0 +1,52 @@
+{
+  "id": "spanish-clip-046",
+  "title": {
+    "es": "Escenas familiares 046",
+    "en": "Family scenes 046",
+    "uk": "Сімейні сцени 046"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en la pausa.",
+    "en": "Listen to the scene and choose the correct word during the pause.",
+    "uk": "Слухай сцену та обирай правильне слово під час паузи."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-046/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-046/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 7.05,
+      "es": "más importantes del universo, de las personas más amorosas y sacan.",
+      "tr": {
+        "en": "most important people in the universe, from the most loving and caring people.",
+        "uk": "найважливіших людей у Всесвіті, від найбільш люблячих і турботливих людей."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "universo",
+      "kind": "quiz",
+      "pauseAt": 6.9,
+      "context": "más importantes del ___",
+      "options": [
+        "universo",
+        "camino",
+        "bosque"
+      ],
+      "answer": "universo",
+      "accept": [],
+      "translation": {
+        "en": "universe",
+        "uk": "Всесвіт"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

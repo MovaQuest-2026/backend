@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-061",
+  "title": {
+    "es": "Escenas familiares 061",
+    "en": "Family scenes 061",
+    "uk": "Сімейні сцени 061"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-061/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-061/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.58,
+      "es": "quiero ir No te voy a forzar",
+      "tr": {
+        "en": "I want to go I'm not going to force you",
+        "uk": "Я хочу піти, я не буду змушувати тебе"
+      }
+    },
+    {
+      "start": 2.58,
+      "end": 13.65,
+      "es": "Es prohibido, acérgate a la guabrilla, ¿caso no sabes? Solo quiero decirle algo Por favor, no la voy a Mira, yo hablo ahorita",
+      "tr": {
+        "en": "It's forbidden, get closer to the girl, don't you know? I just want to tell you something. Please, I'm not going to talk to you. Look, I'll talk right now.",
+        "uk": "Заборонено, підійди ближче до дівчини, ти не знаєш? Я просто хочу тобі дещо сказати. Будь ласка, я не буду з тобою говорити. Слухай, я зараз поговорю."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "quiero",
+      "kind": "quiz",
+      "pauseAt": 2.48,
+      "context": "___ ir No te voy a forzar",
+      "options": [
+        "quiero",
+        "forzar",
+        "prohibido"
+      ],
+      "answer": "quiero",
+      "accept": [],
+      "translation": {
+        "en": "wanna",
+        "uk": "хочу"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "prohibido",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "Es ___, acérgate a la guabrilla, ¿caso no sabes? Solo quiero decirle algo Por favor, no la voy a Mira, yo hablo ahorita",
+      "options": [
+        "prohibido",
+        "quiero",
+        "forzar"
+      ],
+      "answer": "prohibido",
+      "accept": [],
+      "translation": {
+        "en": "forbidden",
+        "uk": "заборонено"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

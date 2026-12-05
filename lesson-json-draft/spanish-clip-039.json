@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-039",
+  "title": {
+    "es": "Conversaciones cotidianas 039",
+    "en": "Everyday conversations 039",
+    "uk": "Повсякденні розмови 039"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-039/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-039/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.78,
+      "es": "amigo! No te hagas esta boluda No, no lloré Bueno",
+      "tr": {
+        "en": "friend! Don't be stupid No, I didn't cry Well",
+        "uk": "друг! Не будь дурним Ні, я не плакала Ну"
+      }
+    },
+    {
+      "start": 6.78,
+      "end": 12.65,
+      "es": "Se viene la paliza Yo le rindo la cabeza No",
+      "tr": {
+        "en": "The beating is coming I give my head No",
+        "uk": "Побиття йде Я даю голову Ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "amigo",
+      "kind": "quiz",
+      "pauseAt": 6.68,
+      "context": "___! No te hagas esta boluda No, no lloré Bueno",
+      "options": [
+        "amigo",
+        "hagas",
+        "boluda"
+      ],
+      "answer": "amigo",
+      "accept": [],
+      "translation": {
+        "en": "friend",
+        "uk": "друг"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "viene",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "Se ___ la paliza Yo le rindo la cabeza No",
+      "options": [
+        "viene",
+        "amigo",
+        "hagas"
+      ],
+      "answer": "viene",
+      "accept": [],
+      "translation": {
+        "en": "comes",
+        "uk": "приходить"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

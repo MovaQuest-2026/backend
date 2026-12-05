@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-037",
+  "title": {
+    "es": "Conversaciones cotidianas 037",
+    "en": "Everyday conversations 037",
+    "uk": "Повсякденні розмови 037"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-037/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-037/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.91,
+      "es": "yo, yo No pasa nada Era muy gracioso eso, ya acordé al streaming, estaba mal Para ustedes",
+      "tr": {
+        "en": "me, me It's okay That was very funny, I already agreed to streaming, it was wrong For you",
+        "uk": "я, я, все гаразд. Це було дуже смішно, я вже погодився на трансляцію, для вас це було неправильно"
+      }
+    },
+    {
+      "start": 5.91,
+      "end": 11.65,
+      "es": "no, no No, no Labate la boca con agua y con shampoo, wacho ¿Pero viene Tulio o no viene?",
+      "tr": {
+        "en": "No, no No, no Wash your mouth with water and shampoo, wow. But is Tulio coming or not coming?",
+        "uk": "Ні, ні Ні, ні Помийте рот водою з шампунем, вау. Але приходить Туліо чи не приходить?"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "pasa",
+      "kind": "quiz",
+      "pauseAt": 5.81,
+      "context": "yo, yo No ___ nada Era muy gracioso eso, ya acordé al streaming, estaba mal Para ustedes",
+      "options": [
+        "pasa",
+        "nada",
+        "gracioso"
+      ],
+      "answer": "pasa",
+      "accept": [],
+      "translation": {
+        "en": "happens",
+        "uk": "відбувається"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "labate",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "no, no No, no ___ la boca con agua y con shampoo, wacho ¿Pero viene Tulio o no viene?",
+      "options": [
+        "labate",
+        "pasa",
+        "nada"
+      ],
+      "answer": "labate",
+      "accept": [],
+      "translation": {
+        "en": "labate",
+        "uk": "labate"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

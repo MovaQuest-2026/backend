@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-047",
+  "title": {
+    "es": "Escenas familiares 047",
+    "en": "Family scenes 047",
+    "uk": "Сімейні сцени 047"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-047/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-047/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.31,
+      "es": "Sí Y siempre que salía a hacer compras Me veía, se acercaba a mí Me saludaba, se acercaba",
+      "tr": {
+        "en": "Yes And whenever I went out shopping he saw me, he approached me he greeted me, he approached me",
+        "uk": "Так, і щоразу, коли я виходила за покупками, він бачив мене, підходив до мене, вітався, підходив до мене"
+      }
+    },
+    {
+      "start": 7.31,
+      "end": 12.65,
+      "es": "Nada, llamaba para desearte un feliz día de la madre ¿Qué te dijo?",
+      "tr": {
+        "en": "Nothing, I was calling to wish you a happy Mother's Day. What did he say to you?",
+        "uk": "Нічого, я дзвонив, щоб привітати вас з Днем матері. Що він тобі сказав?"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "siempre",
+      "kind": "quiz",
+      "pauseAt": 7.21,
+      "context": "Sí Y ___ que salía a hacer compras Me veía, se acercaba a mí Me saludaba, se acercaba",
+      "options": [
+        "siempre",
+        "salía",
+        "hacer"
+      ],
+      "answer": "siempre",
+      "accept": [],
+      "translation": {
+        "en": "always",
+        "uk": "завжди"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "nada",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___, llamaba para desearte un feliz día de la madre ¿Qué te dijo?",
+      "options": [
+        "nada",
+        "siempre",
+        "salía"
+      ],
+      "answer": "nada",
+      "accept": [],
+      "translation": {
+        "en": "nothing",
+        "uk": "нічого"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

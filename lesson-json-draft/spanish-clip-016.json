@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-016",
+  "title": {
+    "es": "Conversación política 016",
+    "en": "Political conversation 016",
+    "uk": "Політична розмова 016"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 15,
+  "cover": "/clips/spanish-clip-016/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-016/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.21,
+      "es": "bonitos entonces me siento sumamente convencida de que mi militancia de 15 años dejado grandes amigos estoy",
+      "tr": {
+        "en": "beautiful then I feel extremely convinced that my militancy of 15 years left great friends I am",
+        "uk": "прекрасно, тоді я відчуваю себе надзвичайно переконаним, що моя войовничість 15 років залишила чудових друзів, якими я є"
+      }
+    },
+    {
+      "start": 6.21,
+      "end": 10.9,
+      "es": "porque van a estar dentro del gobierno y lo que yo no quiero es estar precisamente",
+      "tr": {
+        "en": "because they are going to be inside the government and what I don't want is to be precisely",
+        "uk": "тому що вони будуть всередині уряду, а я не хочу, щоб вони були саме так"
+      }
+    },
+    {
+      "start": 10.9,
+      "end": 14.5,
+      "es": "mí mire cómo le brillaron los ojos rodrigo cuando cuando cuando",
+      "tr": {
+        "en": "I looked at how Rodrigo's eyes shone when when when when",
+        "uk": "Я дивився, як сяють очі Родріго коли коли коли коли"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "bonitos",
+      "kind": "quiz",
+      "pauseAt": 6.11,
+      "context": "___ entonces me siento sumamente convencida de que mi militancia de 15 años dejado grandes amigos estoy",
+      "options": [
+        "bonitos",
+        "entonces",
+        "siento"
+      ],
+      "answer": "bonitos",
+      "accept": [],
+      "translation": {
+        "en": "pretty",
+        "uk": "красива"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "porque",
+      "kind": "quiz",
+      "pauseAt": 10.8,
+      "context": "___ van a estar dentro del gobierno y lo que yo no quiero es estar precisamente",
+      "options": [
+        "porque",
+        "bonitos",
+        "entonces"
+      ],
+      "answer": "porque",
+      "accept": [],
+      "translation": {
+        "en": "because",
+        "uk": "тому що"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "mire",
+      "kind": "quiz",
+      "pauseAt": 14.4,
+      "context": "mí ___ cómo le brillaron los ojos rodrigo cuando cuando cuando",
+      "options": [
+        "mire",
+        "bonitos",
+        "entonces"
+      ],
+      "answer": "mire",
+      "accept": [],
+      "translation": {
+        "en": "Look",
+        "uk": "Подивіться"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

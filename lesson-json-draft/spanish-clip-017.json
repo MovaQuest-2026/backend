@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-017",
+  "title": {
+    "es": "Conversación política 017",
+    "en": "Political conversation 017",
+    "uk": "Політична розмова 017"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-017/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-017/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.86,
+      "es": "no voy a estar en un partido que no defiende sus ideas dentro de un gobierno",
+      "tr": {
+        "en": "I am not going to be in a party that does not defend its ideas within a government",
+        "uk": "Я не збираюся бути в партії, яка не відстоює свої ідеї в уряді"
+      }
+    },
+    {
+      "start": 4.86,
+      "end": 9.68,
+      "es": "violencia política de género con el poder político si es la mujer hoy día más",
+      "tr": {
+        "en": "political gender violence with political power if it is women today more",
+        "uk": "політичне гендерне насильство з політичною владою, якщо це жінки сьогодні більше"
+      }
+    },
+    {
+      "start": 9.68,
+      "end": 12.5,
+      "es": "sin filtro póngame por favor open jaime no al",
+      "tr": {
+        "en": "without filter, please open me, jaime, no",
+        "uk": "без фільтра, будь ласка, відкрий мене, Джеймі, ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "estar",
+      "kind": "quiz",
+      "pauseAt": 4.76,
+      "context": "no voy a ___ en un partido que no defiende sus ideas dentro de un gobierno",
+      "options": [
+        "estar",
+        "partido",
+        "defiende"
+      ],
+      "answer": "estar",
+      "accept": [],
+      "translation": {
+        "en": "be",
+        "uk": "бути"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "violencia",
+      "kind": "quiz",
+      "pauseAt": 9.58,
+      "context": "___ política de género con el poder político si es la mujer hoy día más",
+      "options": [
+        "violencia",
+        "estar",
+        "partido"
+      ],
+      "answer": "violencia",
+      "accept": [],
+      "translation": {
+        "en": "violence",
+        "uk": "насильство"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "filtro",
+      "kind": "quiz",
+      "pauseAt": 12.4,
+      "context": "sin ___ póngame por favor open jaime no al",
+      "options": [
+        "filtro",
+        "estar",
+        "partido"
+      ],
+      "answer": "filtro",
+      "accept": [],
+      "translation": {
+        "en": "filter",
+        "uk": "фільтр"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-013",
+  "title": {
+    "es": "Conversación política 013",
+    "en": "Political conversation 013",
+    "uk": "Політична розмова 013"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 15,
+  "cover": "/clips/spanish-clip-013/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-013/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.25,
+      "es": "tono que me que me que me queda cómodo no no tengo problema",
+      "tr": {
+        "en": "tone that suits me that suits me no I don't have a problem",
+        "uk": "тон, який мені підходить, який мені підходить, ні, у мене немає проблем"
+      }
+    },
+    {
+      "start": 3.25,
+      "end": 8.63,
+      "es": "antes que carolina toda sea candidata presidencial que nos diga dónde está la plata claro claro o sea",
+      "tr": {
+        "en": "Before Carolina becomes a presidential candidate, tell us where the money is, of course, of course.",
+        "uk": "Перш ніж Кароліна стане кандидатом у президенти, скажіть нам, де гроші, звичайно, звичайно."
+      }
+    },
+    {
+      "start": 8.63,
+      "end": 14.5,
+      "es": "decir algo más yo creo que la pasita en este momento está con una cantidad de pretendientes que se lo quisiera",
+      "tr": {
+        "en": "say something else, I think that the girl at this moment is with a number of suitors who would like it",
+        "uk": "скажи ще щось, я думаю, що дівчина в цей момент є з кількома залицяльниками, які хотіли б цього"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "tono",
+      "kind": "quiz",
+      "pauseAt": 3.15,
+      "context": "___ que me que me que me queda cómodo no no tengo problema",
+      "options": [
+        "tono",
+        "queda",
+        "cómodo"
+      ],
+      "answer": "tono",
+      "accept": [],
+      "translation": {
+        "en": "tone",
+        "uk": "тон"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "antes",
+      "kind": "quiz",
+      "pauseAt": 8.53,
+      "context": "___ que carolina toda sea candidata presidencial que nos diga dónde está la plata claro claro o sea",
+      "options": [
+        "antes",
+        "tono",
+        "queda"
+      ],
+      "answer": "antes",
+      "accept": [],
+      "translation": {
+        "en": "before",
+        "uk": "раніше"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "decir",
+      "kind": "quiz",
+      "pauseAt": 14.4,
+      "context": "___ algo más yo creo que la pasita en este momento está con una cantidad de pretendientes que se lo quisiera",
+      "options": [
+        "decir",
+        "tono",
+        "queda"
+      ],
+      "answer": "decir",
+      "accept": [],
+      "translation": {
+        "en": "say",
+        "uk": "сказати"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

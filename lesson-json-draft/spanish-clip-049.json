@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-049",
+  "title": {
+    "es": "Escenas familiares 049",
+    "en": "Family scenes 049",
+    "uk": "Сімейні сцени 049"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 17,
+  "cover": "/clips/spanish-clip-049/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-049/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.69,
+      "es": "Mami, yo entiendo todo lo que te molesta de mí Y también entiendo que te llegue",
+      "tr": {
+        "en": "Mommy, I understand everything that bothers you about me And I also understand that it comes to you",
+        "uk": "Мамо, я розумію все, що вас турбує про мене, і я також розумію, що це стосується вас"
+      }
+    },
+    {
+      "start": 4.69,
+      "end": 9.87,
+      "es": "Los errores se quedan ¿Tú te arrepientes de haberme tenido? ¿Qué? No, ¿por qué dices eso?",
+      "tr": {
+        "en": "Mistakes stay. Do you regret having me? That? No, why do you say that?",
+        "uk": "Помилки залишаються. Ти шкодуєш про мене? що? Ні, чому ти це кажеш?"
+      }
+    },
+    {
+      "start": 9.87,
+      "end": 16.5,
+      "es": "ahí sí ya me agarraste ya Mira, yo, yo estuve a punto de contraer nupcias con Azul y Marcita Pero me dejó por otro",
+      "tr": {
+        "en": "There you already caught me. Look, I, I was about to marry Azul and Marcita, but he left me for someone else.",
+        "uk": "Ось ти мене вже зловив. Слухай, я, я збирався одружитися на Азулі та Марсіті, але він покинув мене заради іншої."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "mami",
+      "kind": "quiz",
+      "pauseAt": 4.59,
+      "context": "___, yo entiendo todo lo que te molesta de mí Y también entiendo que te llegue",
+      "options": [
+        "mami",
+        "entiendo",
+        "todo"
+      ],
+      "answer": "mami",
+      "accept": [],
+      "translation": {
+        "en": "mommy",
+        "uk": "мама"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "errores",
+      "kind": "quiz",
+      "pauseAt": 9.77,
+      "context": "Los ___ se quedan ¿Tú te arrepientes de haberme tenido? ¿Qué? No, ¿por qué dices eso?",
+      "options": [
+        "errores",
+        "mami",
+        "entiendo"
+      ],
+      "answer": "errores",
+      "accept": [],
+      "translation": {
+        "en": "errors",
+        "uk": "помилки"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "agarraste",
+      "kind": "quiz",
+      "pauseAt": 16.4,
+      "context": "ahí sí ya me ___ ya Mira, yo, yo estuve a punto de contraer nupcias con Azul y Marcita Pero me dejó por otro",
+      "options": [
+        "agarraste",
+        "mami",
+        "entiendo"
+      ],
+      "answer": "agarraste",
+      "accept": [],
+      "translation": {
+        "en": "you grabbed",
+        "uk": "ти схопив"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

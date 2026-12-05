@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-033",
+  "title": {
+    "es": "Conversaciones cotidianas 033",
+    "en": "Everyday conversations 033",
+    "uk": "Повсякденні розмови 033"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-033/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-033/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.12,
+      "es": "se me escapó Estamos en streaming, wacho ¡No me rompa la pica! Bueno, pues escúchame Voy a hacer una ruidilla",
+      "tr": {
+        "en": "It escaped me We're streaming, wow Don't break my nerve! Well, listen to me, I'm going to make a little noise.",
+        "uk": "Мені це не вдалося. Ми транслюємо, вау, не зламай мені нерви! Ну, послухайте мене, я буду трохи шуміти."
+      }
+    },
+    {
+      "start": 8.12,
+      "end": 11.65,
+      "es": "hola Es una Nintendo, amigo Es una Nintendo Tuli",
+      "tr": {
+        "en": "hello, it's a Nintendo, friend, it's a Nintendo Tuli",
+        "uk": "привіт, це Nintendo, друже, це Nintendo Tuli"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "escapó",
+      "kind": "quiz",
+      "pauseAt": 8.02,
+      "context": "se me ___ Estamos en streaming, wacho ¡No me rompa la pica! Bueno, pues escúchame Voy a hacer una ruidilla",
+      "options": [
+        "escapó",
+        "estamos",
+        "streaming"
+      ],
+      "answer": "escapó",
+      "accept": [],
+      "translation": {
+        "en": "escaped",
+        "uk": "втік"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "hola",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "___ Es una Nintendo, amigo Es una Nintendo Tuli",
+      "options": [
+        "hola",
+        "escapó",
+        "estamos"
+      ],
+      "answer": "hola",
+      "accept": [],
+      "translation": {
+        "en": "hello",
+        "uk": "привіт"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

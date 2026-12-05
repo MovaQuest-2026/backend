@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-044",
+  "title": {
+    "es": "Conversaciones cotidianas 044",
+    "en": "Everyday conversations 044",
+    "uk": "Повсякденні розмови 044"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-044/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-044/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.71,
+      "es": "Cada vez me quiero ir más lejos Es la miniatura del gamba Perdón",
+      "tr": {
+        "en": "Every time I want to go further It's the miniature of the shrimp Sorry",
+        "uk": "Кожного разу я хочу йти далі Це мініатюра креветки Вибачте"
+      }
+    },
+    {
+      "start": 4.71,
+      "end": 13.65,
+      "es": "¿por qué Angie rechaza hasta algo en nosotros? Yo creo que es porque a ninguno de nosotros nos gusta la concha Sí Por ahí va",
+      "tr": {
+        "en": "Why does Angie even reject something in us? I think it's because none of us like the shell Yes That's where it goes",
+        "uk": "Чому Енджі навіть щось відкидає в нас? Я думаю, це тому, що ніхто з нас не любить оболонку. Так, ось куди вона йде"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "cada",
+      "kind": "quiz",
+      "pauseAt": 4.61,
+      "context": "___ vez me quiero ir más lejos Es la miniatura del gamba Perdón",
+      "options": [
+        "cada",
+        "quiero",
+        "lejos"
+      ],
+      "answer": "cada",
+      "accept": [],
+      "translation": {
+        "en": "each",
+        "uk": "кожен"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "angie",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "¿por qué ___ rechaza hasta algo en nosotros? Yo creo que es porque a ninguno de nosotros nos gusta la concha Sí Por ahí va",
+      "options": [
+        "angie",
+        "cada",
+        "quiero"
+      ],
+      "answer": "angie",
+      "accept": [],
+      "translation": {
+        "en": "angie",
+        "uk": "Енджі"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

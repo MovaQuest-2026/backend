@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-024",
+  "title": {
+    "es": "Conversación política 024",
+    "en": "Political conversation 024",
+    "uk": "Політична розмова 024"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 17,
+  "cover": "/clips/spanish-clip-024/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-024/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.94,
+      "es": "verdad así que yo soy una mujer de centro",
+      "tr": {
+        "en": "true so I am a woman from the center",
+        "uk": "правда так я жінка з центру"
+      }
+    },
+    {
+      "start": 2.94,
+      "end": 9.1,
+      "es": "distinta es dura se supone que somos el partido por la democracia la democracia no existe",
+      "tr": {
+        "en": "different is hard we are supposed to be the party for democracy democracy does not exist",
+        "uk": "інакше важко, ми повинні бути партією за демократію демократії не існує"
+      }
+    },
+    {
+      "start": 9.1,
+      "end": 16.5,
+      "es": "me queda porque de verdad que las declaras desde las declaraciones de principio el partido no hay nada pero",
+      "tr": {
+        "en": "It remains with me because the truth is that you declare them from the declarations of principle of the party, there is nothing but",
+        "uk": "Це залишається зі мною, тому що правда полягає в тому, що ви заявляєте про це з декларацій принципів партії, немає нічого, крім"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "verdad",
+      "kind": "quiz",
+      "pauseAt": 2.84,
+      "context": "___ así que yo soy una mujer de centro",
+      "options": [
+        "verdad",
+        "mujer",
+        "centro"
+      ],
+      "answer": "verdad",
+      "accept": [],
+      "translation": {
+        "en": "TRUE",
+        "uk": "ПРАВДА"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "distinta",
+      "kind": "quiz",
+      "pauseAt": 9.0,
+      "context": "___ es dura se supone que somos el partido por la democracia la democracia no existe",
+      "options": [
+        "distinta",
+        "verdad",
+        "mujer"
+      ],
+      "answer": "distinta",
+      "accept": [],
+      "translation": {
+        "en": "different",
+        "uk": "різні"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "queda",
+      "kind": "quiz",
+      "pauseAt": 16.4,
+      "context": "me ___ porque de verdad que las declaras desde las declaraciones de principio el partido no hay nada pero",
+      "options": [
+        "queda",
+        "verdad",
+        "mujer"
+      ],
+      "answer": "queda",
+      "accept": [],
+      "translation": {
+        "en": "is left over",
+        "uk": "залишається"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

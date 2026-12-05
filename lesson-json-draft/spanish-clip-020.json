@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-020",
+  "title": {
+    "es": "Conversación política 020",
+    "en": "Political conversation 020",
+    "uk": "Політична розмова 020"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-020/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-020/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.84,
+      "es": "ppd vicepresidenta del ppd pa soares cómo está muy bien con salo que es",
+      "tr": {
+        "en": "ppd vice president of the ppd pa soares how he is very well with salo that he is",
+        "uk": "ppd віце-президент ppd pa soares як він дуже добре ставиться до сало, яким він є"
+      }
+    },
+    {
+      "start": 4.84,
+      "end": 10.65,
+      "es": "por 260 millones pero él la quería que presentaron contra la municipalidad santa cuando",
+      "tr": {
+        "en": "for 260 million but he wanted it to be presented against the holy municipality when",
+        "uk": "за 260 мільйонів, але він хотів, щоб це було представлено проти священного муніципалітету, коли"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "vicepresidenta",
+      "kind": "quiz",
+      "pauseAt": 4.74,
+      "context": "ppd ___ del ppd pa soares cómo está muy bien con salo que es",
+      "options": [
+        "vicepresidenta",
+        "soares",
+        "cómo"
+      ],
+      "answer": "vicepresidenta",
+      "accept": [],
+      "translation": {
+        "en": "vice president",
+        "uk": "віце-президент"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "millones",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "por 260 ___ pero él la quería que presentaron contra la municipalidad santa cuando",
+      "options": [
+        "millones",
+        "vicepresidenta",
+        "soares"
+      ],
+      "answer": "millones",
+      "accept": [],
+      "translation": {
+        "en": "million",
+        "uk": "мільйон"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

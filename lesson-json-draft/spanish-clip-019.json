@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-019",
+  "title": {
+    "es": "Conversación política 019",
+    "en": "Political conversation 019",
+    "uk": "Політична розмова 019"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-019/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-019/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.89,
+      "es": "la cámara uno por favor que está diciendo que que renunció al",
+      "tr": {
+        "en": "the camera one please who is saying that he gave up the",
+        "uk": "камеру, будь ласка, хто каже, що він відмовився від"
+      }
+    },
+    {
+      "start": 3.89,
+      "end": 10.65,
+      "es": "a callar esto porque creo que lo tengo apretado aquí hace muchos años hace muchos años que me tengo que estar",
+      "tr": {
+        "en": "to keep quiet about this because I think I have had it tight here for many years, I have to be here for many years",
+        "uk": "мовчати про це, тому що я думаю, що мені тут було тісно багато років, я повинен бути тут багато років"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "cámara",
+      "kind": "quiz",
+      "pauseAt": 3.79,
+      "context": "la ___ uno por favor que está diciendo que que renunció al",
+      "options": [
+        "cámara",
+        "favor",
+        "está"
+      ],
+      "answer": "cámara",
+      "accept": [],
+      "translation": {
+        "en": "camera",
+        "uk": "камера"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "callar",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "a ___ esto porque creo que lo tengo apretado aquí hace muchos años hace muchos años que me tengo que estar",
+      "options": [
+        "callar",
+        "cámara",
+        "favor"
+      ],
+      "answer": "callar",
+      "accept": [],
+      "translation": {
+        "en": "shut up",
+        "uk": "заткнись"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

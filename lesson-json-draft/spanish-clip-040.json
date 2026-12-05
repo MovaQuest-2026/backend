@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-040",
+  "title": {
+    "es": "Conversaciones cotidianas 040",
+    "en": "Everyday conversations 040",
+    "uk": "Повсякденні розмови 040"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-040/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-040/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.67,
+      "es": "Por una cabeza De un noble potrillo ¿Qué?",
+      "tr": {
+        "en": "For a head Of a noble foal What?",
+        "uk": "За голову благородного лоша Що?"
+      }
+    },
+    {
+      "start": 2.67,
+      "end": 10.65,
+      "es": "¿Pero por qué? Yo creo que está afrontando desde el respeto de él y vos te estás enojando el pelo Pero pará, amigo, del respeto",
+      "tr": {
+        "en": "But why? I think he is facing it out of respect for him and you are making your hair angry. But stop, friend, with respect",
+        "uk": "Але чому? Я думаю, що він зіткнувся з цим із поваги до нього, а ти сердиш своє волосся. Але зупинись, друже, з повагою"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "cabeza",
+      "kind": "quiz",
+      "pauseAt": 2.57,
+      "context": "Por una ___ De un noble potrillo ¿Qué?",
+      "options": [
+        "cabeza",
+        "noble",
+        "potrillo"
+      ],
+      "answer": "cabeza",
+      "accept": [],
+      "translation": {
+        "en": "head",
+        "uk": "голова"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pero",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "¿___ por qué? Yo creo que está afrontando desde el respeto de él y vos te estás enojando el pelo Pero pará, amigo, del respeto",
+      "options": [
+        "pero",
+        "cabeza",
+        "noble"
+      ],
+      "answer": "pero",
+      "accept": [],
+      "translation": {
+        "en": "but",
+        "uk": "але"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

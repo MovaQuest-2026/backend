@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-025",
+  "title": {
+    "es": "Conversación política 025",
+    "en": "Political conversation 025",
+    "uk": "Політична розмова 025"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-025/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-025/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.37,
+      "es": "sueldo a ver y cambiame el gc como la presentamos a",
+      "tr": {
+        "en": "salary let's see and change the gc as we present it to",
+        "uk": "зарплата, давайте подивимося та змінимо gc, як ми це представляємо"
+      }
+    },
+    {
+      "start": 5.37,
+      "end": 9.81,
+      "es": "independencia o un buen rato hacer política",
+      "tr": {
+        "en": "independence or a good time doing politics",
+        "uk": "незалежність або добре провести час, займаючись політикою"
+      }
+    },
+    {
+      "start": 9.81,
+      "end": 12.5,
+      "es": "perdón no muchos casos por",
+      "tr": {
+        "en": "sorry not many cases for",
+        "uk": "вибачте, не так багато випадків для"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "sueldo",
+      "kind": "quiz",
+      "pauseAt": 5.27,
+      "context": "___ a ver y cambiame el gc como la presentamos a",
+      "options": [
+        "sueldo",
+        "cambiame",
+        "presentamos"
+      ],
+      "answer": "sueldo",
+      "accept": [],
+      "translation": {
+        "en": "salary",
+        "uk": "зарплата"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "independencia",
+      "kind": "quiz",
+      "pauseAt": 9.71,
+      "context": "___ o un buen rato hacer política",
+      "options": [
+        "independencia",
+        "sueldo",
+        "cambiame"
+      ],
+      "answer": "independencia",
+      "accept": [],
+      "translation": {
+        "en": "independence",
+        "uk": "незалежність"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "perdón",
+      "kind": "quiz",
+      "pauseAt": 12.4,
+      "context": "___ no muchos casos por",
+      "options": [
+        "perdón",
+        "sueldo",
+        "cambiame"
+      ],
+      "answer": "perdón",
+      "accept": [],
+      "translation": {
+        "en": "sorry",
+        "uk": "вибачте"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

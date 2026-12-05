@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-060",
+  "title": {
+    "es": "Escenas familiares 060",
+    "en": "Family scenes 060",
+    "uk": "Сімейні сцени 060"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-060/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-060/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.36,
+      "es": "que la casa no es la misma sin ti Bueno",
+      "tr": {
+        "en": "that the house is not the same without you Well",
+        "uk": "що без тебе дім не той Ну"
+      }
+    },
+    {
+      "start": 4.36,
+      "end": 13.65,
+      "es": "Qué feo, compadre Sí, jueísimo, terrible ¿Quieres que te cuente? No, no, está bien No",
+      "tr": {
+        "en": "How ugly, compadre Yes, very bad, terrible Do you want me to tell you? No, no, it's okay No",
+        "uk": "Як потворно, compadre Так, дуже погано, жахливо Хочете, я вам скажу? Ні, ні, все нормально Ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "casa",
+      "kind": "quiz",
+      "pauseAt": 4.26,
+      "context": "que la ___ no es la misma sin ti Bueno",
+      "options": [
+        "casa",
+        "misma",
+        "bueno"
+      ],
+      "answer": "casa",
+      "accept": [],
+      "translation": {
+        "en": "home",
+        "uk": "додому"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "compadre",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "Qué feo, ___ Sí, jueísimo, terrible ¿Quieres que te cuente? No, no, está bien No",
+      "options": [
+        "compadre",
+        "casa",
+        "misma"
+      ],
+      "answer": "compadre",
+      "accept": [],
+      "translation": {
+        "en": "buddy",
+        "uk": "приятель"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

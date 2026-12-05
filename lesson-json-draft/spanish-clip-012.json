@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-012",
+  "title": {
+    "es": "Conversación política 012",
+    "en": "Political conversation 012",
+    "uk": "Політична розмова 012"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-012/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-012/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.68,
+      "es": "que no sé me genera un poquito de duda lo único que puedo",
+      "tr": {
+        "en": "I don't know, it generates a little doubt in me, the only thing I can do",
+        "uk": "Я не знаю, це породжує в мені трохи сумнівів, єдине, що я можу зробити"
+      }
+    },
+    {
+      "start": 3.68,
+      "end": 11.65,
+      "es": "en su casa que los he escuchado a las conversaciones que tengo con gente que me habla por instagram y todos los comentarios los",
+      "tr": {
+        "en": "at home that I have listened to the conversations I have with people who talk to me on Instagram and all the comments",
+        "uk": "вдома, що я прослухав розмови з людьми, які спілкуються зі мною в Instagram, і всі коментарі"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "genera",
+      "kind": "quiz",
+      "pauseAt": 3.58,
+      "context": "que no sé me ___ un poquito de duda lo único que puedo",
+      "options": [
+        "genera",
+        "poquito",
+        "duda"
+      ],
+      "answer": "genera",
+      "accept": [],
+      "translation": {
+        "en": "generates",
+        "uk": "породжує"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "casa",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "en su ___ que los he escuchado a las conversaciones que tengo con gente que me habla por instagram y todos los comentarios los",
+      "options": [
+        "casa",
+        "genera",
+        "poquito"
+      ],
+      "answer": "casa",
+      "accept": [],
+      "translation": {
+        "en": "home",
+        "uk": "додому"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

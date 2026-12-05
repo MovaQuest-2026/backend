@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-042",
+  "title": {
+    "es": "Conversaciones cotidianas 042",
+    "en": "Everyday conversations 042",
+    "uk": "Повсякденні розмови 042"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-042/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-042/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 9.3,
+      "es": "Hablemos un poco de las inversiones ¿Alguna vez se enamoraron? ¡Cato, me están matando a Militen! Es como los hombres temen al amor, mira ¡Militenas",
+      "tr": {
+        "en": "Let's talk a little about investments. Have you ever fallen in love? Cato, they're killing my Militen! It's how men fear love, look! Militenas",
+        "uk": "Поговоримо трохи про інвестиції. Ви коли-небудь закохувалися? Катон, вони вбивають мого Мілітена! Подивіться, як чоловіки бояться кохання! Мілітенас"
+      }
+    },
+    {
+      "start": 9.3,
+      "end": 13.65,
+      "es": "vení Dale, es para que se vea bien el stream ¡No, no! ¡Qué carajo! ¡No",
+      "tr": {
+        "en": "Come on Dale, it's so the stream can be seen well No, no! What the hell! No",
+        "uk": "Давай, Дейл, це щоб добре було видно струмок Ні, ні! Якого біса! немає"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "hablemos",
+      "kind": "quiz",
+      "pauseAt": 9.2,
+      "context": "___ un poco de las inversiones ¿Alguna vez se enamoraron? ¡Cato, me están matando a Militen! Es como los hombres temen al amor, mira ¡Militenas",
+      "options": [
+        "hablemos",
+        "poco",
+        "inversiones"
+      ],
+      "answer": "hablemos",
+      "accept": [],
+      "translation": {
+        "en": "let's talk",
+        "uk": "давай поговоримо"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "vení",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ Dale, es para que se vea bien el stream ¡No, no! ¡Qué carajo! ¡No",
+      "options": [
+        "vení",
+        "hablemos",
+        "poco"
+      ],
+      "answer": "vení",
+      "accept": [],
+      "translation": {
+        "en": "I came",
+        "uk": "Я прийшов"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-023",
+  "title": {
+    "es": "Conversación política 023",
+    "en": "Political conversation 023",
+    "uk": "Політична розмова 023"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-023/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-023/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 9.35,
+      "es": "absolutamente convencida que la declaración de principios del ppd a mí me convoca pero la verdad es que no la veo en la práctica hace muchos años",
+      "tr": {
+        "en": "I am absolutely convinced that the PPD's declaration of principles calls me together, but the truth is that I have not seen it in practice for many years.",
+        "uk": "Я абсолютно переконаний, що декларація принципів PPD мене об’єднує, але правда в тому, що я не бачив цього на практиці багато років."
+      }
+    },
+    {
+      "start": 9.35,
+      "end": 11.65,
+      "es": "escuchó que va a pasar la ficha y es",
+      "tr": {
+        "en": "He heard that he is going to pass the token and it is",
+        "uk": "Він почув, що збирається передати жетон, і це так"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "absolutamente",
+      "kind": "quiz",
+      "pauseAt": 9.25,
+      "context": "___ convencida que la declaración de principios del ppd a mí me convoca pero la verdad es que no la veo en la práctica hace muchos años",
+      "options": [
+        "absolutamente",
+        "convencida",
+        "declaración"
+      ],
+      "answer": "absolutamente",
+      "accept": [],
+      "translation": {
+        "en": "absolutely",
+        "uk": "абсолютно"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "escuchó",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "___ que va a pasar la ficha y es",
+      "options": [
+        "escuchó",
+        "absolutamente",
+        "convencida"
+      ],
+      "answer": "escuchó",
+      "accept": [],
+      "translation": {
+        "en": "I'm listening",
+        "uk": "я слухаю"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

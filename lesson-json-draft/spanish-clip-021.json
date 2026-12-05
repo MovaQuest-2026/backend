@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-021",
+  "title": {
+    "es": "Conversación política 021",
+    "en": "Political conversation 021",
+    "uk": "Політична розмова 021"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-021/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-021/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.46,
+      "es": "a mí me parece que en honor a la transparencia y a que ya la política se ponga las pilgas y que deje de creer que el",
+      "tr": {
+        "en": "It seems to me that in honor of transparency and that politics now gets its act together and stops believing that the",
+        "uk": "Мені здається, що на честь прозорості та що політика зараз збирається і перестає вірити, що"
+      }
+    },
+    {
+      "start": 7.46,
+      "end": 11.65,
+      "es": "lidera procesos políticos aquí y que cuida su pime por lo tanto yo",
+      "tr": {
+        "en": "He leads political processes here and takes care of his pime, therefore I",
+        "uk": "Він тут керує політичними процесами і дбає про своє діло, тому я"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "parece",
+      "kind": "quiz",
+      "pauseAt": 7.36,
+      "context": "a mí me ___ que en honor a la transparencia y a que ya la política se ponga las pilgas y que deje de creer que el",
+      "options": [
+        "parece",
+        "honor",
+        "transparencia"
+      ],
+      "answer": "parece",
+      "accept": [],
+      "translation": {
+        "en": "seems",
+        "uk": "здається"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "lidera",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "___ procesos políticos aquí y que cuida su pime por lo tanto yo",
+      "options": [
+        "lidera",
+        "parece",
+        "honor"
+      ],
+      "answer": "lidera",
+      "accept": [],
+      "translation": {
+        "en": "leads",
+        "uk": "призводить"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

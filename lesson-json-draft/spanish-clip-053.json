@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-053",
+  "title": {
+    "es": "Escenas familiares 053",
+    "en": "Family scenes 053",
+    "uk": "Сімейні сцени 053"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-053/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-053/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.5,
+      "es": "compadre se cortó el dedo y le tuve que echar alcohol Seguro eso fue lo que oliste Por favor",
+      "tr": {
+        "en": "My friend cut his finger and I had to pour alcohol on it. I'm sure that's what you smelled. Please.",
+        "uk": "Мій друг порізав палець і мені довелося облити його спиртом. Я впевнений, що це ви відчули. Будь ласка"
+      }
+    },
+    {
+      "start": 7.5,
+      "end": 12.65,
+      "es": "qué rico No, primero vamos a hacerle un homenaje a la Nelly Cita",
+      "tr": {
+        "en": "how delicious No, first let's pay tribute to Nelly Cita",
+        "uk": "як смачно. Ні, спочатку давайте віддамо належне Неллі Сіті"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "compadre",
+      "kind": "quiz",
+      "pauseAt": 7.4,
+      "context": "___ se cortó el dedo y le tuve que echar alcohol Seguro eso fue lo que oliste Por favor",
+      "options": [
+        "compadre",
+        "cortó",
+        "dedo"
+      ],
+      "answer": "compadre",
+      "accept": [],
+      "translation": {
+        "en": "buddy",
+        "uk": "приятель"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "rico",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "qué ___ No, primero vamos a hacerle un homenaje a la Nelly Cita",
+      "options": [
+        "rico",
+        "compadre",
+        "cortó"
+      ],
+      "answer": "rico",
+      "accept": [],
+      "translation": {
+        "en": "rich",
+        "uk": "багатий"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

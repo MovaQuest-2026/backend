@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-043",
+  "title": {
+    "es": "Conversaciones cotidianas 043",
+    "en": "Everyday conversations 043",
+    "uk": "Повсякденні розмови 043"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-043/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-043/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.74,
+      "es": "Maruela ¡Digo! Esto es Narnia No, estás en Narnia, ¿en serio? Che, amigo, mirá Te vamos a mostrar esto El delineador está ahí",
+      "tr": {
+        "en": "Maruela I say! This is Narnia No, you're in Narnia, really? Hey, buddy, look, we're going to show you this. The eyeliner is there.",
+        "uk": "Маруела, я кажу! Це Нарнія Ні, ти справді в Нарнії? Гей, друже, дивись, ми покажемо тобі це. Підводка є."
+      }
+    },
+    {
+      "start": 6.74,
+      "end": 13.65,
+      "es": "está bueno estar acostado streamiendo Ponle Matute Matute está todo parado No, no, no A mí me gusta hacer este plano, wacho Matute",
+      "tr": {
+        "en": "It's good to be lying down streaming Put Matute Matute everything is stopped No, no, no I like to make this shot, wacho Matute",
+        "uk": "Приємно лежати, транслювати потокове відео Put Matute Matute усе зупинено Ні, ні, ні, мені подобається робити цей знімок, wacho Matute"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "maruela",
+      "kind": "quiz",
+      "pauseAt": 6.64,
+      "context": "___ ¡Digo! Esto es Narnia No, estás en Narnia, ¿en serio? Che, amigo, mirá Te vamos a mostrar esto El delineador está ahí",
+      "options": [
+        "maruela",
+        "digo",
+        "esto"
+      ],
+      "answer": "maruela",
+      "accept": [],
+      "translation": {
+        "en": "maruela",
+        "uk": "Маруела"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "está",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ bueno estar acostado streamiendo Ponle Matute Matute está todo parado No, no, no A mí me gusta hacer este plano, wacho Matute",
+      "options": [
+        "está",
+        "maruela",
+        "digo"
+      ],
+      "answer": "está",
+      "accept": [],
+      "translation": {
+        "en": "this",
+        "uk": "це"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-027",
+  "title": {
+    "es": "Conversaciones cotidianas 027",
+    "en": "Everyday conversations 027",
+    "uk": "Повсякденні розмови 027"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-027/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-027/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.75,
+      "es": "Che, que se ríen en el chat, no entiendo ¡Va a estar a reírse! ¿Va a estar a reírse, en serio? No Venga, che",
+      "tr": {
+        "en": "Hey, they laugh in the chat, I don't understand. You're going to laugh! Are you going to laugh, seriously? Don't come, hey",
+        "uk": "Гей, вони сміються в чаті, я не розумію. Ти будеш сміятися! Ти будеш сміятися, серйозно? Не приходь, ей"
+      }
+    },
+    {
+      "start": 5.75,
+      "end": 12.65,
+      "es": "amigo Yo quiero decir que desde que me comí ese chicle no he parado de pensar en tu novia Porque quiero que venga la... No, yo ahora",
+      "tr": {
+        "en": "friend I want to say that since I ate that gum I haven't stopped thinking about your girlfriend Because I want the... No, I now",
+        "uk": "друже, я хочу сказати, що відколи я з’їв ту жуйку, я не перестав думати про твою дівчину, тому що я хочу... Ні, я зараз"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "ríen",
+      "kind": "quiz",
+      "pauseAt": 5.65,
+      "context": "Che, que se ___ en el chat, no entiendo ¡Va a estar a reírse! ¿Va a estar a reírse, en serio? No Venga, che",
+      "options": [
+        "ríen",
+        "chat",
+        "entiendo"
+      ],
+      "answer": "ríen",
+      "accept": [],
+      "translation": {
+        "en": "they laugh",
+        "uk": "вони сміються"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "amigo",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___ Yo quiero decir que desde que me comí ese chicle no he parado de pensar en tu novia Porque quiero que venga la... No, yo ahora",
+      "options": [
+        "amigo",
+        "ríen",
+        "chat"
+      ],
+      "answer": "amigo",
+      "accept": [],
+      "translation": {
+        "en": "friend",
+        "uk": "друг"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-009",
+  "title": {
+    "es": "Conversación política 009",
+    "en": "Political conversation 009",
+    "uk": "Політична розмова 009"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-009/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-009/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.09,
+      "es": "y les quiero contar que he renunciado al ppd",
+      "tr": {
+        "en": "and I want to tell you that I have resigned from the ppd",
+        "uk": "і я хочу вам сказати, що я вийшов з ppd"
+      }
+    },
+    {
+      "start": 3.09,
+      "end": 5.88,
+      "es": "poderosa de chile vicepresidenta del país",
+      "tr": {
+        "en": "powerful Chilean vice president of the country",
+        "uk": "могутній чилійський віце-президент країни"
+      }
+    },
+    {
+      "start": 5.88,
+      "end": 10.5,
+      "es": "que he sido bien castigada por venir de ser soy de cuna bien humilde",
+      "tr": {
+        "en": "that I have been well punished for coming from being I am of very humble birth",
+        "uk": "що мене добре покарали за те, що я дуже скромного походження"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "quiero",
+      "kind": "quiz",
+      "pauseAt": 2.99,
+      "context": "y les ___ contar que he renunciado al ppd",
+      "options": [
+        "quiero",
+        "contar",
+        "renunciado"
+      ],
+      "answer": "quiero",
+      "accept": [],
+      "translation": {
+        "en": "wanna",
+        "uk": "хочу"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "poderosa",
+      "kind": "quiz",
+      "pauseAt": 5.78,
+      "context": "___ de chile vicepresidenta del país",
+      "options": [
+        "poderosa",
+        "quiero",
+        "contar"
+      ],
+      "answer": "poderosa",
+      "accept": [],
+      "translation": {
+        "en": "powerful",
+        "uk": "потужний"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "sido",
+      "kind": "quiz",
+      "pauseAt": 10.4,
+      "context": "que he ___ bien castigada por venir de ser soy de cuna bien humilde",
+      "options": [
+        "sido",
+        "quiero",
+        "contar"
+      ],
+      "answer": "sido",
+      "accept": [],
+      "translation": {
+        "en": "been",
+        "uk": "був"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-065",
+  "title": {
+    "es": "Conversaciones sobre comida 065",
+    "en": "Food conversations 065",
+    "uk": "Розмови про їжу 065"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-065/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-065/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.63,
+      "es": "Trolli, ¿por qué me estás enseñando a hacer café? Para que aprendas a preparar algo ¿Qué pasaría si algún día llego a faltar?",
+      "tr": {
+        "en": "Trolli, why are you teaching me how to make coffee? So you can learn to prepare something. What would happen if one day I was absent?",
+        "uk": "Троллі, чому ти вчиш мене варити каву? Так можна навчитися щось готувати. Що було б, якби мене одного дня не було?"
+      }
+    },
+    {
+      "start": 8.63,
+      "end": 12.65,
+      "es": "Si tú lo dices Timba, ¿me sirves más? ¿Preocupado? ¿De qué?",
+      "tr": {
+        "en": "If you say it Timba, are you of more use to me? Concerned? About what?",
+        "uk": "Якщо ти скажеш це Тімба, ти мені будеш корисніший? Занепокоєні? Про що?"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "trolli",
+      "kind": "quiz",
+      "pauseAt": 8.53,
+      "context": "___, ¿por qué me estás enseñando a hacer café? Para que aprendas a preparar algo ¿Qué pasaría si algún día llego a faltar?",
+      "options": [
+        "trolli",
+        "estás",
+        "enseñando"
+      ],
+      "answer": "trolli",
+      "accept": [],
+      "translation": {
+        "en": "trolli",
+        "uk": "троллі"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "dices",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "Si tú lo ___ Timba, ¿me sirves más? ¿Preocupado? ¿De qué?",
+      "options": [
+        "dices",
+        "trolli",
+        "estás"
+      ],
+      "answer": "dices",
+      "accept": [],
+      "translation": {
+        "en": "you say",
+        "uk": "ти кажеш"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-038",
+  "title": {
+    "es": "Conversaciones cotidianas 038",
+    "en": "Everyday conversations 038",
+    "uk": "Повсякденні розмови 038"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-038/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-038/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.31,
+      "es": "Sí Che, eso nunca lo abrí, no se olviden de que se podía abrir A mí este es el delineador que si cagas, apretas el botón y te chingas el culo, ¿no? ¿Te cojo?",
+      "tr": {
+        "en": "Yes Che, I never opened that, don't forget that it could be opened. To me, this is the eyeliner that if you shit, you press the button and fuck your ass, right? Shall I catch you?",
+        "uk": "Так, я цього ніколи не відкривав, не забувай, що можна відкрити. Як на мене, це підводка для очей, що якщо ти сраєш, ти натискаєш кнопку і трахаєш свою дупу, чи не так? Мені вас спіймати?"
+      }
+    },
+    {
+      "start": 8.31,
+      "end": 12.65,
+      "es": "En los próximos días hacemos podcast en la cama también No, wacho Bueno, ¿le gustó?",
+      "tr": {
+        "en": "In the next few days we will do podcasts in bed too No, wacho Well, did you like it?",
+        "uk": "Найближчими днями ми також будемо робити подкасти в ліжку Ні, wacho Ну, тобі сподобалося?"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "nunca",
+      "kind": "quiz",
+      "pauseAt": 8.21,
+      "context": "Sí Che, eso ___ lo abrí, no se olviden de que se podía abrir A mí este es el delineador que si cagas, apretas el botón y te chingas el culo, ¿no? ¿Te cojo?",
+      "options": [
+        "nunca",
+        "abrí",
+        "olviden"
+      ],
+      "answer": "nunca",
+      "accept": [],
+      "translation": {
+        "en": "never",
+        "uk": "ніколи"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "próximos",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "En los ___ días hacemos podcast en la cama también No, wacho Bueno, ¿le gustó?",
+      "options": [
+        "próximos",
+        "nunca",
+        "abrí"
+      ],
+      "answer": "próximos",
+      "accept": [],
+      "translation": {
+        "en": "next",
+        "uk": "наступний"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

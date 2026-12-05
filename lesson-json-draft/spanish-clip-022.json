@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-022",
+  "title": {
+    "es": "Conversación política 022",
+    "en": "Political conversation 022",
+    "uk": "Політична розмова 022"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-022/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-022/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.18,
+      "es": "adentro es como que estoy soy la mujer más del leal no",
+      "tr": {
+        "en": "inside it's like I'm the most loyal woman no",
+        "uk": "всередині ніби я найвірніша жінка ні"
+      }
+    },
+    {
+      "start": 4.18,
+      "end": 9.24,
+      "es": "alejando del partido y y bueno ya todos saben lo último que me pasó",
+      "tr": {
+        "en": "moving away from the game and well everyone knows the last thing that happened to me",
+        "uk": "відійшов від гри, і всі знають, що зі мною сталося останнє"
+      }
+    },
+    {
+      "start": 9.24,
+      "end": 11.5,
+      "es": "ppd pero quiero dedicarme a la",
+      "tr": {
+        "en": "ppd but I want to dedicate myself to",
+        "uk": "ppd, але я хочу присвятити себе"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "adentro",
+      "kind": "quiz",
+      "pauseAt": 4.08,
+      "context": "___ es como que estoy soy la mujer más del leal no",
+      "options": [
+        "adentro",
+        "estoy",
+        "mujer"
+      ],
+      "answer": "adentro",
+      "accept": [],
+      "translation": {
+        "en": "inside",
+        "uk": "всередині"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "alejando",
+      "kind": "quiz",
+      "pauseAt": 9.14,
+      "context": "___ del partido y y bueno ya todos saben lo último que me pasó",
+      "options": [
+        "alejando",
+        "adentro",
+        "estoy"
+      ],
+      "answer": "alejando",
+      "accept": [],
+      "translation": {
+        "en": "moving away",
+        "uk": "віддаляючись"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pero",
+      "kind": "quiz",
+      "pauseAt": 11.4,
+      "context": "ppd ___ quiero dedicarme a la",
+      "options": [
+        "pero",
+        "adentro",
+        "estoy"
+      ],
+      "answer": "pero",
+      "accept": [],
+      "translation": {
+        "en": "but",
+        "uk": "але"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-026",
+  "title": {
+    "es": "Conversaciones cotidianas 026",
+    "en": "Everyday conversations 026",
+    "uk": "Повсякденні розмови 026"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-026/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-026/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.3,
+      "es": "tengo un plan No, no, yo no tengo nada que ver entre ellos cuatro No, eres muy profesional Sí",
+      "tr": {
+        "en": "I have a plan No, no, I have nothing to do with the four of them No, you are very professional Yes",
+        "uk": "У мене є план Ні, ні, я не маю нічого спільного з ними чотирма Ні, ти дуже професійний Так"
+      }
+    },
+    {
+      "start": 7.3,
+      "end": 13.65,
+      "es": "si no me pases loco Me quiero con un tiro Bueno, sí, ¿qué alegría? Las chicas Dale",
+      "tr": {
+        "en": "If you don't drive me crazy, I want myself with a shot. Well, yes, what a joy? The Dale Girls",
+        "uk": "Якщо ви не зведете мене з розуму, я хочу себе з уколом. Ну так, яка радість? Дівчата Дейл"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "tengo",
+      "kind": "quiz",
+      "pauseAt": 7.2,
+      "context": "___ un plan No, no, yo no tengo nada que ver entre ellos cuatro No, eres muy profesional Sí",
+      "options": [
+        "tengo",
+        "plan",
+        "nada"
+      ],
+      "answer": "tengo",
+      "accept": [],
+      "translation": {
+        "en": "I have",
+        "uk": "у мене є"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pases",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "si no me ___ loco Me quiero con un tiro Bueno, sí, ¿qué alegría? Las chicas Dale",
+      "options": [
+        "pases",
+        "tengo",
+        "plan"
+      ],
+      "answer": "pases",
+      "accept": [],
+      "translation": {
+        "en": "passes",
+        "uk": "проходить"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

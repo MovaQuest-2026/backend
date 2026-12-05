@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-058",
+  "title": {
+    "es": "Escenas familiares 058",
+    "en": "Family scenes 058",
+    "uk": "Сімейні сцени 058"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-058/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-058/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.68,
+      "es": "y morilla? Bien, gracias Bien",
+      "tr": {
+        "en": "and morel? Good, thank you Good",
+        "uk": "а морель? Добре, дякую Добре"
+      }
+    },
+    {
+      "start": 2.68,
+      "end": 12.65,
+      "es": "¿Y a la Charo? No, a la Charo no, pues Porque casi siempre en estas fechas estaba con ella Pero ya no Pero ya no",
+      "tr": {
+        "en": "And Charo? No, not like Charo, well Because I was almost always with her on these dates But not anymore But not anymore",
+        "uk": "А Чаро? Ні, не так, як Чаро, тому що я майже завжди був з нею на цих побаченнях, але більше ні, але ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "morilla",
+      "kind": "quiz",
+      "pauseAt": 2.58,
+      "context": "y ___? Bien, gracias Bien",
+      "options": [
+        "morilla",
+        "bien",
+        "gracias"
+      ],
+      "answer": "morilla",
+      "accept": [],
+      "translation": {
+        "en": "morel",
+        "uk": "сморчок"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "charo",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "¿Y a la ___? No, a la Charo no, pues Porque casi siempre en estas fechas estaba con ella Pero ya no Pero ya no",
+      "options": [
+        "charo",
+        "morilla",
+        "bien"
+      ],
+      "answer": "charo",
+      "accept": [],
+      "translation": {
+        "en": "charo",
+        "uk": "чаро"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

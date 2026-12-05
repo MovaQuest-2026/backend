@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-067",
+  "title": {
+    "es": "Conversaciones sobre comida 067",
+    "en": "Food conversations 067",
+    "uk": "Розмови про їжу 067"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-067/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-067/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.33,
+      "es": "Que bien que me levantaste Me levantaste temprano Me muero de hambre Claro, ahora tienes hambre",
+      "tr": {
+        "en": "It's good that you woke me up You woke me up early I'm starving Of course, now you're hungry",
+        "uk": "Добре, що ти мене розбудив, ти мене рано розбудив, я голодую, звичайно, тепер ти голодний"
+      }
+    },
+    {
+      "start": 7.33,
+      "end": 12.65,
+      "es": "preocupa Pues que bueno que te conoces bien Porque estoy perfectamente",
+      "tr": {
+        "en": "worries Well, it's good that you know yourself well Because I'm perfectly fine",
+        "uk": "клопоти Добре, що ти себе добре знаєш, тому що зі мною все добре"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "bien",
+      "kind": "quiz",
+      "pauseAt": 7.23,
+      "context": "Que ___ que me levantaste Me levantaste temprano Me muero de hambre Claro, ahora tienes hambre",
+      "options": [
+        "bien",
+        "levantaste",
+        "temprano"
+      ],
+      "answer": "bien",
+      "accept": [],
+      "translation": {
+        "en": "good",
+        "uk": "добре"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "preocupa",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___ Pues que bueno que te conoces bien Porque estoy perfectamente",
+      "options": [
+        "preocupa",
+        "bien",
+        "levantaste"
+      ],
+      "answer": "preocupa",
+      "accept": [],
+      "translation": {
+        "en": "worries",
+        "uk": "турботи"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

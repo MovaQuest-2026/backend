@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-035",
+  "title": {
+    "es": "Conversaciones cotidianas 035",
+    "en": "Everyday conversations 035",
+    "uk": "Повсякденні розмови 035"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-035/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-035/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.08,
+      "es": "Andate, amigo ¿Me hacen un favor? No, no, niña No te vayas ¡Eh, no te vayas!",
+      "tr": {
+        "en": "Come on, friend. Can you do me a favor? No, no, girl Don't go Hey, don't go!",
+        "uk": "Давай, друже. Ви можете зробити мені послугу? Ні, ні, дівчино Не йди Гей, не йди!"
+      }
+    },
+    {
+      "start": 8.08,
+      "end": 11.65,
+      "es": "los gorreados Ok Sí, sí, lítale No",
+      "tr": {
+        "en": "the gorreados Ok Yes, yes, lítale No",
+        "uk": "the gorreados Ok Так, так, lítale Ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "andate",
+      "kind": "quiz",
+      "pauseAt": 7.98,
+      "context": "___, amigo ¿Me hacen un favor? No, no, niña No te vayas ¡Eh, no te vayas!",
+      "options": [
+        "andate",
+        "amigo",
+        "hacen"
+      ],
+      "answer": "andate",
+      "accept": [],
+      "translation": {
+        "en": "go away",
+        "uk": "піти геть"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "gorreados",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "los ___ Ok Sí, sí, lítale No",
+      "options": [
+        "gorreados",
+        "andate",
+        "amigo"
+      ],
+      "answer": "gorreados",
+      "accept": [],
+      "translation": {
+        "en": "gorados",
+        "uk": "gradas"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

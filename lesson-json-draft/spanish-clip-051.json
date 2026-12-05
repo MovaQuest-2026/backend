@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-051",
+  "title": {
+    "es": "Escenas familiares 051",
+    "en": "Family scenes 051",
+    "uk": "Сімейні сцени 051"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-051/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-051/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.03,
+      "es": "Quiero aprender por mi cuenta Quiero... tengo derecho a cometer mis propios errores Mi amor, la juventud pasa",
+      "tr": {
+        "en": "I want to learn on my own I want... I have the right to make my own mistakes My love, youth passes",
+        "uk": "Я хочу вчитися сам Я хочу... Я маю право на власні помилки Моя любов, молодість минає"
+      }
+    },
+    {
+      "start": 7.03,
+      "end": 10.65,
+      "es": "Gracias si me cortó ¿A ti? Sí, también gracias si me coló",
+      "tr": {
+        "en": "Thanks if he cut me off. To you? Yes, also thanks if you let me in",
+        "uk": "Дякую, якщо він мене перервав. Вам? Так, також дякую, якщо ви впустили мене"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "quiero",
+      "kind": "quiz",
+      "pauseAt": 6.93,
+      "context": "___ aprender por mi cuenta Quiero... tengo derecho a cometer mis propios errores Mi amor, la juventud pasa",
+      "options": [
+        "quiero",
+        "aprender",
+        "cuenta"
+      ],
+      "answer": "quiero",
+      "accept": [],
+      "translation": {
+        "en": "wanna",
+        "uk": "хочу"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "gracias",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "___ si me cortó ¿A ti? Sí, también gracias si me coló",
+      "options": [
+        "gracias",
+        "quiero",
+        "aprender"
+      ],
+      "answer": "gracias",
+      "accept": [],
+      "translation": {
+        "en": "thank you",
+        "uk": "дякую"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

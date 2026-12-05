@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-066",
+  "title": {
+    "es": "Conversaciones sobre comida 066",
+    "en": "Food conversations 066",
+    "uk": "Розмови про їжу 066"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-066/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-066/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.37,
+      "es": "Oye, te dije que estabas honesto Tu prima la coja Que también es mi prima",
+      "tr": {
+        "en": "Hey, I told you you were honest. Your cousin is lame. She's also my cousin.",
+        "uk": "Гей, я ж тобі сказав, що ти чесний. Твій двоюрідний брат кульгавий. Вона теж моя двоюрідна сестра."
+      }
+    },
+    {
+      "start": 5.37,
+      "end": 12.65,
+      "es": "Si soy el mejor comedor de toda la calle ¿Qué digo de la calle? De todo el barrio No estoy preocupado",
+      "tr": {
+        "en": "If I am the best eater on the entire street, what do I say about the street? Of the whole neighborhood I'm not worried",
+        "uk": "Якщо я найкращий їдач на всій вулиці, що я скажу про вулицю? За всю околицю я не переживаю"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "dije",
+      "kind": "quiz",
+      "pauseAt": 5.27,
+      "context": "Oye, te ___ que estabas honesto Tu prima la coja Que también es mi prima",
+      "options": [
+        "dije",
+        "estabas",
+        "honesto"
+      ],
+      "answer": "dije",
+      "accept": [],
+      "translation": {
+        "en": "said",
+        "uk": "сказав"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "mejor",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "Si soy el ___ comedor de toda la calle ¿Qué digo de la calle? De todo el barrio No estoy preocupado",
+      "options": [
+        "mejor",
+        "dije",
+        "estabas"
+      ],
+      "answer": "mejor",
+      "accept": [],
+      "translation": {
+        "en": "better",
+        "uk": "краще"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}
