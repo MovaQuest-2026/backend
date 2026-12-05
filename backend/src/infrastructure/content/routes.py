@@ -13,9 +13,9 @@ from sqlalchemy.exc import IntegrityError
 from ...infrastructure.auth.deps import CurrentSuperUserDep
 from ...infrastructure.dependencies import AsyncSessionDep
 from ...infrastructure.http_exceptions import HTTPException
-from ...modules.content.models import Lesson, MediaVideo
+from ...modules.content.models import Lesson, LessonContent, MediaVideo
 from ...wiring.settings import settings
-from .schemas import LessonResponse, MediaFileResponse
+from .schemas import LessonCueResponse, LessonGapResponse, LessonResponse, LessonVideoResponse, MediaFileResponse
 
 router = APIRouter(tags=["Content"])
 
@@ -59,9 +59,9 @@ def _response(video: MediaVideo) -> MediaFileResponse:
     )
 
 
-def _lesson_response(lesson: Lesson) -> LessonResponse:
+def _lesson_response(lesson: Lesson, content: LessonContent | None = None) -> LessonResponse:
     """Map the normalized database row to the frontend's catalog contract."""
-    return LessonResponse(
+    response = LessonResponse(
         id=lesson.slug,
         title={"es": lesson.title_es, "en": lesson.title_en, "uk": lesson.title_uk},
         description={"es": lesson.description_es, "en": lesson.description_en, "uk": lesson.description_uk},
@@ -73,9 +73,26 @@ def _lesson_response(lesson: Lesson) -> LessonResponse:
         coming_soon=lesson.coming_soon,
         video_url=f"/api/v1/content/videos/{quote(lesson.video_name)}" if lesson.video_name else None,
     )
+    if content is None:
+        return response
+
+    payload = content.payload
+    response.target_language = str(payload.get("targetLanguage", "es"))
+    response.video = LessonVideoResponse(
+        type="file",
+        src=response.video_url or str(payload.get("video", {}).get("src", "")),
+    )
+    response.cues = [LessonCueResponse.model_validate(cue) for cue in payload.get("cues", [])]
+    response.gaps = [LessonGapResponse.model_validate(gap) for gap in payload.get("gaps", [])]
+    return response
 
 
-@router.get("/lessons", response_model=list[LessonResponse], summary="List lessons")
+@router.get(
+    "/lessons",
+    response_model=list[LessonResponse],
+    response_model_exclude_none=True,
+    summary="List lessons",
+)
 async def list_lessons(db: AsyncSessionDep) -> list[LessonResponse]:
     """Return the lesson catalog in the same shape the mobile frontend already consumes."""
     lessons = (
@@ -86,13 +103,19 @@ async def list_lessons(db: AsyncSessionDep) -> list[LessonResponse]:
     return [_lesson_response(lesson) for lesson in lessons]
 
 
-@router.get("/lessons/{lesson_id}", response_model=LessonResponse, summary="Get a lesson")
+@router.get(
+    "/lessons/{lesson_id}",
+    response_model=LessonResponse,
+    response_model_exclude_none=True,
+    summary="Get a lesson",
+)
 async def get_lesson(lesson_id: str, db: AsyncSessionDep) -> LessonResponse:
-    """Return one lesson by the stable ID used by the frontend."""
+    """Return the lesson card and, when imported, its complete JSON content."""
     lesson = await db.get(Lesson, lesson_id)
     if lesson is None:
         raise HTTPException(status_code=404, detail="Lesson not found.")
-    return _lesson_response(lesson)
+    content = await db.get(LessonContent, lesson_id)
+    return _lesson_response(lesson, content)
 
 
 @router.get("/videos", response_model=list[MediaFileResponse], summary="List stored videos")
