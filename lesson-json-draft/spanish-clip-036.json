@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-036",
+  "title": {
+    "es": "Conversaciones cotidianas 036",
+    "en": "Everyday conversations 036",
+    "uk": "Повсякденні розмови 036"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-036/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-036/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.53,
+      "es": "que luego tenemos un problema ¿Qué pasó? ¿Qué te pasó? Es que me quedé muy lejos algo No me asustes así",
+      "tr": {
+        "en": "Then we have a problem. What happened? What happened to you? It's just that I was very far away from something. Don't scare me like that.",
+        "uk": "Тоді у нас проблема. що сталося Що з тобою сталося? Просто я був дуже далеко від чогось. Не лякай мене так."
+      }
+    },
+    {
+      "start": 7.53,
+      "end": 12.65,
+      "es": "pero grabá detrás Igual no sé Parece que hay cosa igual Mira, da vuelta",
+      "tr": {
+        "en": "but record behind Maybe I don't know It seems like there is something the same Look, turn around",
+        "uk": "але запис позаду Можливо, я не знаю Здається, щось таке ж є Подивіться, оберніться"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "luego",
+      "kind": "quiz",
+      "pauseAt": 7.43,
+      "context": "que ___ tenemos un problema ¿Qué pasó? ¿Qué te pasó? Es que me quedé muy lejos algo No me asustes así",
+      "options": [
+        "luego",
+        "tenemos",
+        "problema"
+      ],
+      "answer": "luego",
+      "accept": [],
+      "translation": {
+        "en": "then",
+        "uk": "потім"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pero",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___ grabá detrás Igual no sé Parece que hay cosa igual Mira, da vuelta",
+      "options": [
+        "pero",
+        "luego",
+        "tenemos"
+      ],
+      "answer": "pero",
+      "accept": [],
+      "translation": {
+        "en": "but",
+        "uk": "але"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-068",
+  "title": {
+    "es": "Conversaciones sobre comida 068",
+    "en": "Food conversations 068",
+    "uk": "Розмови про їжу 068"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-068/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-068/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.51,
+      "es": "¿Dónde está el desayuno? Me hiciste la palabra por favor, ¿sabes? Me encantaría daros la cena de desayuno Pero como no veníais",
+      "tr": {
+        "en": "Where is breakfast? You said please to me, you know? I would love to give you breakfast dinner but since you weren't coming",
+        "uk": "Де сніданок? Ти сказав мені будь ласка, розумієш? Я хотів би дати тобі сніданок, вечерю, але ти не прийшов"
+      }
+    },
+    {
+      "start": 8.51,
+      "end": 13.65,
+      "es": "a comer Solo preparé para mí ¡El karma! Hola a todos Hola Timba, ¿cómo estás?",
+      "tr": {
+        "en": "to eat I only prepared for myself Karma! Hello everyone Hello Timba, how are you?",
+        "uk": "їсти я тільки собі приготувала Карму! Привіт усім. Привіт, Тимба, як справи?"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "dónde",
+      "kind": "quiz",
+      "pauseAt": 8.41,
+      "context": "¿___ está el desayuno? Me hiciste la palabra por favor, ¿sabes? Me encantaría daros la cena de desayuno Pero como no veníais",
+      "options": [
+        "dónde",
+        "está",
+        "desayuno"
+      ],
+      "answer": "dónde",
+      "accept": [],
+      "translation": {
+        "en": "where",
+        "uk": "де"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "comer",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "a ___ Solo preparé para mí ¡El karma! Hola a todos Hola Timba, ¿cómo estás?",
+      "options": [
+        "comer",
+        "dónde",
+        "está"
+      ],
+      "answer": "comer",
+      "accept": [],
+      "translation": {
+        "en": "eat",
+        "uk": "їсти"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

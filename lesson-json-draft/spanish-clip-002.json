@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-002",
+  "title": {
+    "es": "Conversación política 002",
+    "en": "Political conversation 002",
+    "uk": "Політична розмова 002"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-002/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-002/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.62,
+      "es": "pero bien decente lo vio el juicio cuenta",
+      "tr": {
+        "en": "but the trial saw it very decently",
+        "uk": "але суд побачив це дуже пристойно"
+      }
+    },
+    {
+      "start": 3.62,
+      "end": 13.65,
+      "es": "estaba internamente o sea nosotros 15 años esta pelea entonces ya perdón pero ya esta cuestión el maltrato era brutal",
+      "tr": {
+        "en": "It was internally, that is, we had this fight for 15 years, so I'm sorry, but this issue, the abuse was brutal.",
+        "uk": "Це було внутрішньо, тобто у нас була ця боротьба протягом 15 років, тож вибачте, але це питання, насильство було жорстоким."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "pero",
+      "kind": "quiz",
+      "pauseAt": 3.52,
+      "context": "___ bien decente lo vio el juicio cuenta",
+      "options": [
+        "pero",
+        "bien",
+        "decente"
+      ],
+      "answer": "pero",
+      "accept": [],
+      "translation": {
+        "en": "but",
+        "uk": "але"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "estaba",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ internamente o sea nosotros 15 años esta pelea entonces ya perdón pero ya esta cuestión el maltrato era brutal",
+      "options": [
+        "estaba",
+        "pero",
+        "bien"
+      ],
+      "answer": "estaba",
+      "accept": [],
+      "translation": {
+        "en": "was",
+        "uk": "був"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

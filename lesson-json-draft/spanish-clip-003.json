@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-003",
+  "title": {
+    "es": "Conversación política 003",
+    "en": "Political conversation 003",
+    "uk": "Політична розмова 003"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-003/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-003/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.97,
+      "es": "nosotros amigas de la casa señoras y señores viene con un tono de ropa",
+      "tr": {
+        "en": "we friends of the house ladies and gentlemen comes with a tone of clothing",
+        "uk": "ми, друзі дому, леді та джентльмени, маємо тон одягу"
+      }
+    },
+    {
+      "start": 3.97,
+      "end": 10.65,
+      "es": "el ppd lo que hicimos en algún momento fue clara que cada candidato que se presentara a la elección popular tuviera ficha",
+      "tr": {
+        "en": "what the ppd did at some point was clear that each candidate who ran for the popular election had a file",
+        "uk": "те, що в певний момент зробила ДПД, показало, що кожен кандидат, який балотувався на народних виборах, мав досьє"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "nosotros",
+      "kind": "quiz",
+      "pauseAt": 3.87,
+      "context": "___ amigas de la casa señoras y señores viene con un tono de ropa",
+      "options": [
+        "nosotros",
+        "amigas",
+        "casa"
+      ],
+      "answer": "nosotros",
+      "accept": [],
+      "translation": {
+        "en": "us",
+        "uk": "нас"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "hicimos",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "el ppd lo que ___ en algún momento fue clara que cada candidato que se presentara a la elección popular tuviera ficha",
+      "options": [
+        "hicimos",
+        "nosotros",
+        "amigas"
+      ],
+      "answer": "hicimos",
+      "accept": [],
+      "translation": {
+        "en": "we did",
+        "uk": "ми зробили"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

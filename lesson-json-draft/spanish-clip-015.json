@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-015",
+  "title": {
+    "es": "Conversación política 015",
+    "en": "Political conversation 015",
+    "uk": "Політична розмова 015"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-015/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-015/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.95,
+      "es": "imagínate los montos son bien altos y la loría no ha investigado",
+      "tr": {
+        "en": "Imagine the amounts are very high and the Loría has not investigated",
+        "uk": "Уявіть, що суми дуже великі, а Loría не розслідувала"
+      }
+    },
+    {
+      "start": 3.95,
+      "end": 8.05,
+      "es": "tonto que la gente en su casa es tonta la gente en su casa ya conoce",
+      "tr": {
+        "en": "stupid, the people at home are stupid, the people at home already know",
+        "uk": "дурні, вдома дурні, вдома вже знають"
+      }
+    },
+    {
+      "start": 8.05,
+      "end": 12.5,
+      "es": "bien bueno que una pregunta para usted se va ahora un periodo de reflexión",
+      "tr": {
+        "en": "well good that a question for you now leaves a period of reflection",
+        "uk": "добре, що питання для вас зараз залишає час для роздумів"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "imagínate",
+      "kind": "quiz",
+      "pauseAt": 3.85,
+      "context": "___ los montos son bien altos y la loría no ha investigado",
+      "options": [
+        "imagínate",
+        "montos",
+        "bien"
+      ],
+      "answer": "imagínate",
+      "accept": [],
+      "translation": {
+        "en": "Imagine",
+        "uk": "Уявіть собі"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "tonto",
+      "kind": "quiz",
+      "pauseAt": 7.95,
+      "context": "___ que la gente en su casa es tonta la gente en su casa ya conoce",
+      "options": [
+        "tonto",
+        "imagínate",
+        "montos"
+      ],
+      "answer": "tonto",
+      "accept": [],
+      "translation": {
+        "en": "silly",
+        "uk": "дурний"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "bien",
+      "kind": "quiz",
+      "pauseAt": 12.4,
+      "context": "___ bueno que una pregunta para usted se va ahora un periodo de reflexión",
+      "options": [
+        "bien",
+        "imagínate",
+        "montos"
+      ],
+      "answer": "bien",
+      "accept": [],
+      "translation": {
+        "en": "good",
+        "uk": "добре"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

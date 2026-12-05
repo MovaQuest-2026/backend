@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-041",
+  "title": {
+    "es": "Conversaciones cotidianas 041",
+    "en": "Everyday conversations 041",
+    "uk": "Повсякденні розмови 041"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-041/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-041/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.96,
+      "es": "no! ¡No, che, es una trampa! Pensé en la miniatura del gamba No, no, no",
+      "tr": {
+        "en": "No! No, man, it's a trap! I thought about the miniature shrimp No, no, no",
+        "uk": "ні! Ні, чоловіче, це пастка! Я думав про мініатюрну креветку Ні, ні, ні"
+      }
+    },
+    {
+      "start": 5.96,
+      "end": 12.65,
+      "es": "Para mí te gustó estar en la cama, wacho Hola, chal Eso le gustó Está bueno estar",
+      "tr": {
+        "en": "For me you liked being in bed, wacho Hello, chal He liked that It's good to be",
+        "uk": "Для мене тобі подобалося бути в ліжку, wacho Привіт, чал Йому це подобалося Це добре бути"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "trampa",
+      "kind": "quiz",
+      "pauseAt": 5.86,
+      "context": "no! ¡No, che, es una ___! Pensé en la miniatura del gamba No, no, no",
+      "options": [
+        "trampa",
+        "pensé",
+        "miniatura"
+      ],
+      "answer": "trampa",
+      "accept": [],
+      "translation": {
+        "en": "trap",
+        "uk": "пастка"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "para",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___ mí te gustó estar en la cama, wacho Hola, chal Eso le gustó Está bueno estar",
+      "options": [
+        "para",
+        "trampa",
+        "pensé"
+      ],
+      "answer": "para",
+      "accept": [],
+      "translation": {
+        "en": "for",
+        "uk": "для"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

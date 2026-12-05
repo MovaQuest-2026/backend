@@ -1,0 +1,115 @@
+{
+  "id": "spanish-clip-014",
+  "title": {
+    "es": "Conversación política 014",
+    "en": "Political conversation 014",
+    "uk": "Політична розмова 014"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 16,
+  "cover": "/clips/spanish-clip-014/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-014/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.52,
+      "es": "vuelta pero yo creo que la violencia política de",
+      "tr": {
+        "en": "return but I believe that the political violence of",
+        "uk": "повернутися, але я вважаю, що політичне насильство"
+      }
+    },
+    {
+      "start": 2.52,
+      "end": 5.5,
+      "es": "entonces bueno lo hizo también en algún momento con catalin",
+      "tr": {
+        "en": "then well he also did it at some point with catalin",
+        "uk": "добре, він також зробив це в якийсь момент з каталіном"
+      }
+    },
+    {
+      "start": 5.5,
+      "end": 11.36,
+      "es": "le tenía puesto recién a la paz porque me gustaría preguntarle nuevo sobre eso antes de entrar en el otro el otro el",
+      "tr": {
+        "en": "I had just set it to peace because I would like to ask you again about that before entering the other the other the",
+        "uk": "Я щойно встановив це, тому що я хотів би ще раз запитати вас про це перед тим, як увійти в інший the other the"
+      }
+    },
+    {
+      "start": 11.36,
+      "end": 15.35,
+      "es": "arranco con el programa del día de hoy después de la bombita que dejó pasuarias",
+      "tr": {
+        "en": "I start with today's program after the bomb that left a lot of trouble",
+        "uk": "Я починаю сьогоднішню програму після бомби, яка спричинила багато лиха"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "vuelta",
+      "kind": "quiz",
+      "pauseAt": 2.42,
+      "context": "___ pero yo creo que la violencia política de",
+      "options": [
+        "vuelta",
+        "pero",
+        "creo"
+      ],
+      "answer": "vuelta",
+      "accept": [],
+      "translation": {
+        "en": "lap",
+        "uk": "на колінах"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "entonces",
+      "kind": "quiz",
+      "pauseAt": 5.4,
+      "context": "___ bueno lo hizo también en algún momento con catalin",
+      "options": [
+        "entonces",
+        "vuelta",
+        "pero"
+      ],
+      "answer": "entonces",
+      "accept": [],
+      "translation": {
+        "en": "so",
+        "uk": "так"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "tenía",
+      "kind": "quiz",
+      "pauseAt": 11.26,
+      "context": "le ___ puesto recién a la paz porque me gustaría preguntarle nuevo sobre eso antes de entrar en el otro el otro el",
+      "options": [
+        "tenía",
+        "vuelta",
+        "pero"
+      ],
+      "answer": "tenía",
+      "accept": [],
+      "translation": {
+        "en": "had",
+        "uk": "мав"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

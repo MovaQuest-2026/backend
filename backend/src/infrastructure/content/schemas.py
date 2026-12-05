@@ -1,6 +1,34 @@
 """API schemas for the lesson catalog and database-backed media."""
 
+from typing import Literal
+
 from pydantic import BaseModel, ConfigDict, Field
+
+
+class LessonVideoResponse(BaseModel):
+    type: Literal["file"] = "file"
+    src: str
+
+
+class LessonCueResponse(BaseModel):
+    start: float = Field(ge=0)
+    end: float = Field(gt=0)
+    es: str
+    tr: dict[str, str]
+
+
+class LessonGapResponse(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
+
+    id: str
+    kind: Literal["quiz", "nextWord", "answer", "repeat"]
+    pause_at: float = Field(ge=0, alias="pauseAt", serialization_alias="pauseAt")
+    context: str = ""
+    options: list[str] = Field(default_factory=list)
+    answer: str
+    accept: list[str] = Field(default_factory=list)
+    translation: dict[str, str]
+    max_attempts: int = Field(default=3, ge=1, alias="maxAttempts", serialization_alias="maxAttempts")
 
 
 class LessonResponse(BaseModel):
@@ -18,6 +46,10 @@ class LessonResponse(BaseModel):
     pinned: bool = False
     coming_soon: bool = Field(default=False, serialization_alias="comingSoon")
     video_url: str | None = Field(default=None, serialization_alias="videoUrl")
+    target_language: str | None = Field(default=None, serialization_alias="targetLanguage")
+    video: LessonVideoResponse | None = None
+    cues: list[LessonCueResponse] | None = None
+    gaps: list[LessonGapResponse] | None = None
 
 
 class MediaFileResponse(BaseModel):

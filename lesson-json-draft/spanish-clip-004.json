@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-004",
+  "title": {
+    "es": "Conversación política 004",
+    "en": "Political conversation 004",
+    "uk": "Політична розмова 004"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-004/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-004/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.73,
+      "es": "contenta además me voy a solucionar me voy absolutamente convencida de que el camino",
+      "tr": {
+        "en": "I'm also happy, I'm going to solve myself, I'm absolutely convinced that the path",
+        "uk": "Я теж щасливий, збираюся вирішувати сам, я абсолютно переконаний, що шлях"
+      }
+    },
+    {
+      "start": 4.73,
+      "end": 8.92,
+      "es": "bancando gente como ella como ella porque no es la única hay mucha gente que",
+      "tr": {
+        "en": "banking people like her because she is not the only one there are many people who",
+        "uk": "Банківські люди люблять її, тому що вона не єдина, є багато людей, які"
+      }
+    },
+    {
+      "start": 8.92,
+      "end": 13.5,
+      "es": "porque para ser candidata a la presidencia yo creo que es bien interesante antes de",
+      "tr": {
+        "en": "because to be a candidate for the presidency I think it is very interesting before",
+        "uk": "тому що бути кандидатом у президенти, я думаю, це дуже цікаво раніше"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "contenta",
+      "kind": "quiz",
+      "pauseAt": 4.63,
+      "context": "___ además me voy a solucionar me voy absolutamente convencida de que el camino",
+      "options": [
+        "contenta",
+        "además",
+        "solucionar"
+      ],
+      "answer": "contenta",
+      "accept": [],
+      "translation": {
+        "en": "happy",
+        "uk": "щасливий"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "bancando",
+      "kind": "quiz",
+      "pauseAt": 8.82,
+      "context": "___ gente como ella como ella porque no es la única hay mucha gente que",
+      "options": [
+        "bancando",
+        "contenta",
+        "además"
+      ],
+      "answer": "bancando",
+      "accept": [],
+      "translation": {
+        "en": "banking",
+        "uk": "банківська справа"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "porque",
+      "kind": "quiz",
+      "pauseAt": 13.4,
+      "context": "___ para ser candidata a la presidencia yo creo que es bien interesante antes de",
+      "options": [
+        "porque",
+        "contenta",
+        "además"
+      ],
+      "answer": "porque",
+      "accept": [],
+      "translation": {
+        "en": "because",
+        "uk": "тому що"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

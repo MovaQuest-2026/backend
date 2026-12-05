@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-056",
+  "title": {
+    "es": "Escenas familiares 056",
+    "en": "Family scenes 056",
+    "uk": "Сімейні сцени 056"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-056/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-056/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.22,
+      "es": "Porque no te gusta Tito y tampoco te gusta Valentino por la misma razón Porque son iguales No, no, no, pero eso no tiene nada que ver contigo Hola, Lorena, ¿qué tal?",
+      "tr": {
+        "en": "Because you don't like Tito and you don't like Valentino for the same reason Because they are the same No, no, no, but that has nothing to do with you Hello, Lorena, how are you?",
+        "uk": "Тому що ти не любиш Тіто і Валентино з тієї самої причини Тому що вони однакові Ні, ні, ні, але це не має до тебе нічого спільного. Привіт, Лорена, як справи?"
+      }
+    },
+    {
+      "start": 8.22,
+      "end": 12.65,
+      "es": "te llamaba para desearte un muy feliz día de la madre Alotere, ¿cómo estás? Soy yo, Gaspar",
+      "tr": {
+        "en": "I was calling to wish you a very happy Mother's Day Alotere, how are you? It's me, Gaspar",
+        "uk": "Я дзвонив, щоб привітати тебе з Днем матері, Алотере, як справи? Це я, Гаспар"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "porque",
+      "kind": "quiz",
+      "pauseAt": 8.12,
+      "context": "___ no te gusta Tito y tampoco te gusta Valentino por la misma razón Porque son iguales No, no, no, pero eso no tiene nada que ver contigo Hola, Lorena, ¿qué tal?",
+      "options": [
+        "porque",
+        "gusta",
+        "tito"
+      ],
+      "answer": "porque",
+      "accept": [],
+      "translation": {
+        "en": "because",
+        "uk": "тому що"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "llamaba",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "te ___ para desearte un muy feliz día de la madre Alotere, ¿cómo estás? Soy yo, Gaspar",
+      "options": [
+        "llamaba",
+        "porque",
+        "gusta"
+      ],
+      "answer": "llamaba",
+      "accept": [],
+      "translation": {
+        "en": "called",
+        "uk": "дзвонив"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

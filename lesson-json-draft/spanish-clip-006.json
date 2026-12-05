@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-006",
+  "title": {
+    "es": "Conversación política 006",
+    "en": "Political conversation 006",
+    "uk": "Політична розмова 006"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-006/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-006/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.82,
+      "es": "nada que me puede poner un segundito por favor el el gc que",
+      "tr": {
+        "en": "nothing, can you give me a second, please, the gc that",
+        "uk": "нічого, можете ви дати мені секунду, будь ласка, gc це"
+      }
+    },
+    {
+      "start": 3.82,
+      "end": 11.65,
+      "es": "me encanta gente con convicción coherencia y consistencia que no es lo mismo hay gente que es coherente pero muy consistente",
+      "tr": {
+        "en": "I love people with conviction, coherence and consistency, which is not the same. There are people who are coherent but very consistent.",
+        "uk": "Я люблю людей з переконанням, послідовністю та послідовністю, що не те саме. Є люди злагоджені, але дуже послідовні."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "nada",
+      "kind": "quiz",
+      "pauseAt": 3.72,
+      "context": "___ que me puede poner un segundito por favor el el gc que",
+      "options": [
+        "nada",
+        "puede",
+        "poner"
+      ],
+      "answer": "nada",
+      "accept": [],
+      "translation": {
+        "en": "nothing",
+        "uk": "нічого"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "encanta",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "me ___ gente con convicción coherencia y consistencia que no es lo mismo hay gente que es coherente pero muy consistente",
+      "options": [
+        "encanta",
+        "nada",
+        "puede"
+      ],
+      "answer": "encanta",
+      "accept": [],
+      "translation": {
+        "en": "loves",
+        "uk": "любить"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

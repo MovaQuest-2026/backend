@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-032",
+  "title": {
+    "es": "Conversaciones cotidianas 032",
+    "en": "Everyday conversations 032",
+    "uk": "Повсякденні розмови 032"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-032/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-032/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.78,
+      "es": "Entramos todos acá Yo no me pienso acostar con cuatro hombres siempre Dale, boluda, si tengo concha yo ¿No te da cosa que entre con ropa de la calle a tu",
+      "tr": {
+        "en": "Let's all come in here. I'm not going to sleep with four men all the time. Come on, idiot, if I have a pussy, don't you mind if I come into your street clothes?",
+        "uk": "Давайте всі сюди. Я не буду весь час спати з чотирма чоловіками. Давай, ідіот, якщо в мене є кицька, ти не заперечуєш, якщо я піду у твій вуличний одяг?"
+      }
+    },
+    {
+      "start": 7.78,
+      "end": 13.65,
+      "es": "lo que pasó fue que... entró la dalchison ahora que es cuando mucha gente invierte en Bitcoin y empieza a gastar este",
+      "tr": {
+        "en": "What happened was that... the dalchison came in now that is when many people invest in Bitcoin and start spending this",
+        "uk": "Те, що сталося, полягало в тому, що... дальчісон з’явився зараз, коли багато людей інвестують у біткойн і починають їх витрачати"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "entramos",
+      "kind": "quiz",
+      "pauseAt": 7.68,
+      "context": "___ todos acá Yo no me pienso acostar con cuatro hombres siempre Dale, boluda, si tengo concha yo ¿No te da cosa que entre con ropa de la calle a tu",
+      "options": [
+        "entramos",
+        "todos",
+        "pienso"
+      ],
+      "answer": "entramos",
+      "accept": [],
+      "translation": {
+        "en": "we enter",
+        "uk": "ми входимо"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pasó",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "lo que ___ fue que... entró la dalchison ahora que es cuando mucha gente invierte en Bitcoin y empieza a gastar este",
+      "options": [
+        "pasó",
+        "entramos",
+        "todos"
+      ],
+      "answer": "pasó",
+      "accept": [],
+      "translation": {
+        "en": "passed",
+        "uk": "пройшли"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

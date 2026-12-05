@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-010",
+  "title": {
+    "es": "Conversación política 010",
+    "en": "Political conversation 010",
+    "uk": "Політична розмова 010"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 15,
+  "cover": "/clips/spanish-clip-010/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-010/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.55,
+      "es": "par de segundos en esta presentación primero saludar a la gente en su casa que nos ve como todas las noches y quiero contarle a la gente",
+      "tr": {
+        "en": "couple of seconds in this presentation first to greet the people at home who see us like every night and I want to tell people",
+        "uk": "спочатку кілька секунд у цій презентації, щоб привітати людей вдома, які бачать нас, як щовечора, і я хочу сказати людям"
+      }
+    },
+    {
+      "start": 7.55,
+      "end": 12.09,
+      "es": "agrupaciones pero el ciudad no lo que tiene mayor información al respecto del monto",
+      "tr": {
+        "en": "groups but the city does not have more information regarding the amount",
+        "uk": "групи, але місто не має більше інформації щодо суми"
+      }
+    },
+    {
+      "start": 12.09,
+      "end": 14.5,
+      "es": "cualquiera pero pretendientes políticos para",
+      "tr": {
+        "en": "anyone but political suitors for",
+        "uk": "хто завгодно, крім політичних залицяльників"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "segundos",
+      "kind": "quiz",
+      "pauseAt": 7.45,
+      "context": "par de ___ en esta presentación primero saludar a la gente en su casa que nos ve como todas las noches y quiero contarle a la gente",
+      "options": [
+        "segundos",
+        "presentación",
+        "primero"
+      ],
+      "answer": "segundos",
+      "accept": [],
+      "translation": {
+        "en": "seconds",
+        "uk": "секунд"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "agrupaciones",
+      "kind": "quiz",
+      "pauseAt": 11.99,
+      "context": "___ pero el ciudad no lo que tiene mayor información al respecto del monto",
+      "options": [
+        "agrupaciones",
+        "segundos",
+        "presentación"
+      ],
+      "answer": "agrupaciones",
+      "accept": [],
+      "translation": {
+        "en": "groupings",
+        "uk": "групування"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "cualquiera",
+      "kind": "quiz",
+      "pauseAt": 14.4,
+      "context": "___ pero pretendientes políticos para",
+      "options": [
+        "cualquiera",
+        "segundos",
+        "presentación"
+      ],
+      "answer": "cualquiera",
+      "accept": [],
+      "translation": {
+        "en": "any",
+        "uk": "будь-який"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

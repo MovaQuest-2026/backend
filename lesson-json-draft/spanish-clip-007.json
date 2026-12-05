@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-007",
+  "title": {
+    "es": "Conversación política 007",
+    "en": "Political conversation 007",
+    "uk": "Політична розмова 007"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-007/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-007/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.42,
+      "es": "están llamando a otras partes amarillo demócratas con amarillo y a la",
+      "tr": {
+        "en": "They are calling other parts yellow Democrats with yellow and the",
+        "uk": "Вони називають інші частини жовтими демократами з жовтим і"
+      }
+    },
+    {
+      "start": 6.42,
+      "end": 13.65,
+      "es": "maltrato interno por pensar distinto lo que pasa es que en un partido de centro",
+      "tr": {
+        "en": "internal abuse for thinking differently, what happens is that in a centrist party",
+        "uk": "внутрішнє насильство за інше мислення, що відбувається в центристській партії"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "están",
+      "kind": "quiz",
+      "pauseAt": 6.32,
+      "context": "___ llamando a otras partes amarillo demócratas con amarillo y a la",
+      "options": [
+        "están",
+        "llamando",
+        "otras"
+      ],
+      "answer": "están",
+      "accept": [],
+      "translation": {
+        "en": "are",
+        "uk": "є"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "maltrato",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ interno por pensar distinto lo que pasa es que en un partido de centro",
+      "options": [
+        "maltrato",
+        "están",
+        "llamando"
+      ],
+      "answer": "maltrato",
+      "accept": [],
+      "translation": {
+        "en": "abuse",
+        "uk": "зловживання"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

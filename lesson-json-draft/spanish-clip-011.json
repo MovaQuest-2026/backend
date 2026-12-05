@@ -1,0 +1,115 @@
+{
+  "id": "spanish-clip-011",
+  "title": {
+    "es": "Conversación política 011",
+    "en": "Political conversation 011",
+    "uk": "Політична розмова 011"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 15,
+  "cover": "/clips/spanish-clip-011/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-011/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.21,
+      "es": "ponme búscame búscame una música especial para declaración",
+      "tr": {
+        "en": "play me find me find me a special music for declaration",
+        "uk": "зіграй мене, знайди мене, знайди мені спеціальну музику для оголошення"
+      }
+    },
+    {
+      "start": 4.21,
+      "end": 7.12,
+      "es": "y renunciar ppd me siento libre me siento",
+      "tr": {
+        "en": "and give up ppd I feel free I feel",
+        "uk": "і відмовитися від ppd Я відчуваю себе вільним Я відчуваю"
+      }
+    },
+    {
+      "start": 7.12,
+      "end": 11.66,
+      "es": "medio con el caso soki michi al final con un hoyo bien grande de",
+      "tr": {
+        "en": "middle with the soki michi case at the end with a very large hole of",
+        "uk": "посередині з футляром soki michi на кінці з дуже великим отвором"
+      }
+    },
+    {
+      "start": 11.66,
+      "end": 14.35,
+      "es": "internamente no quiere ser algo más no",
+      "tr": {
+        "en": "internally it doesn't want to be something else no",
+        "uk": "внутрішньо він не хоче бути чимось іншим ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "ponme",
+      "kind": "quiz",
+      "pauseAt": 4.11,
+      "context": "___ búscame búscame una música especial para declaración",
+      "options": [
+        "ponme",
+        "búscame",
+        "música"
+      ],
+      "answer": "ponme",
+      "accept": [],
+      "translation": {
+        "en": "put me",
+        "uk": "посади мене"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "renunciar",
+      "kind": "quiz",
+      "pauseAt": 7.02,
+      "context": "y ___ ppd me siento libre me siento",
+      "options": [
+        "renunciar",
+        "ponme",
+        "búscame"
+      ],
+      "answer": "renunciar",
+      "accept": [],
+      "translation": {
+        "en": "give up",
+        "uk": "здаватися"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "medio",
+      "kind": "quiz",
+      "pauseAt": 11.56,
+      "context": "___ con el caso soki michi al final con un hoyo bien grande de",
+      "options": [
+        "medio",
+        "ponme",
+        "búscame"
+      ],
+      "answer": "medio",
+      "accept": [],
+      "translation": {
+        "en": "half",
+        "uk": "половина"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

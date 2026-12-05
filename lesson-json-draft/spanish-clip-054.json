@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-054",
+  "title": {
+    "es": "Escenas familiares 054",
+    "en": "Family scenes 054",
+    "uk": "Сімейні сцени 054"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-054/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-054/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.32,
+      "es": "yo hablo Y salen a lincharte de vuelta Por favor, no digas nada ¿Tú nunca te has enamorado? Uy",
+      "tr": {
+        "en": "I speak And they come out to lynch you back Please, don't say anything Have you never been in love? oops",
+        "uk": "Я говорю, і вони виходять, щоб вас лінчувати, будь ласка, нічого не кажіть. Ви ніколи не були закохані? ой"
+      }
+    },
+    {
+      "start": 8.32,
+      "end": 11.65,
+      "es": "le mando saludos de todos Gracias Bien",
+      "tr": {
+        "en": "I send you greetings from everyone. Thank you. Good.",
+        "uk": "Шлю вам від усіх вітання. дякую добре."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "hablo",
+      "kind": "quiz",
+      "pauseAt": 8.22,
+      "context": "yo ___ Y salen a lincharte de vuelta Por favor, no digas nada ¿Tú nunca te has enamorado? Uy",
+      "options": [
+        "hablo",
+        "salen",
+        "lincharte"
+      ],
+      "answer": "hablo",
+      "accept": [],
+      "translation": {
+        "en": "speak",
+        "uk": "говорити"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "mando",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "le ___ saludos de todos Gracias Bien",
+      "options": [
+        "mando",
+        "hablo",
+        "salen"
+      ],
+      "answer": "mando",
+      "accept": [],
+      "translation": {
+        "en": "command",
+        "uk": "команда"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

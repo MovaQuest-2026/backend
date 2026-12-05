@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-030",
+  "title": {
+    "es": "Conversaciones cotidianas 030",
+    "en": "Everyday conversations 030",
+    "uk": "Повсякденні розмови 030"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-030/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-030/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.8,
+      "es": "¿Qué carajo? ¿Las luces apagadas? ¿Por qué cree que apague las luces? Como corani, como",
+      "tr": {
+        "en": "What the fuck? The lights off? Why do you think I turned off the lights? Like Corani, like",
+        "uk": "Що за біса? Вимкнено світло? Як ви думаєте, чому я вимкнув світло? Як Корані, як"
+      }
+    },
+    {
+      "start": 5.8,
+      "end": 10.65,
+      "es": "papá Compas lo hicimos Compas lo hicimos Yo no puedo creer No, no me pases",
+      "tr": {
+        "en": "dad Compas we did it Compas we did it I can't believe No, don't pass me",
+        "uk": "тато Компас ми це зробили Компас ми це зробили Я не можу повірити Ні, не проходь повз мене"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "carajo",
+      "kind": "quiz",
+      "pauseAt": 5.7,
+      "context": "¿Qué ___? ¿Las luces apagadas? ¿Por qué cree que apague las luces? Como corani, como",
+      "options": [
+        "carajo",
+        "luces",
+        "apagadas"
+      ],
+      "answer": "carajo",
+      "accept": [],
+      "translation": {
+        "en": "fuck",
+        "uk": "ебать"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "papá",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "___ Compas lo hicimos Compas lo hicimos Yo no puedo creer No, no me pases",
+      "options": [
+        "papá",
+        "carajo",
+        "luces"
+      ],
+      "answer": "papá",
+      "accept": [],
+      "translation": {
+        "en": "dad",
+        "uk": "тато"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

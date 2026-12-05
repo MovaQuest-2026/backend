@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-059",
+  "title": {
+    "es": "Escenas familiares 059",
+    "en": "Family scenes 059",
+    "uk": "Сімейні сцени 059"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-059/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-059/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 8.24,
+      "es": "Sí, por eso mismo Por eso quiero guiarte Quiero evitarte malos ratos y futuros arrepentimientos Pero yo no quiero que me evites eso",
+      "tr": {
+        "en": "Yes, that's why I want to guide you. I want to avoid bad times and future regrets. But I don't want you to avoid that.",
+        "uk": "Так, тому я хочу вас направити. Я хочу уникнути поганих часів і майбутніх жалів. Але я не хочу, щоб ти уникав цього."
+      }
+    },
+    {
+      "start": 8.24,
+      "end": 13.65,
+      "es": "pues ya no Tampoco tienes que recordármelo Yo llamo a la Terti y vamos a la Charo Vamos",
+      "tr": {
+        "en": "well not anymore You don't have to remind me either I call Terti and let's go to Charo Let's go",
+        "uk": "ну більше ні. Тобі також не потрібно мені нагадувати. Я дзвоню Терті, і давайте підемо до Чаро. Давайте підемо"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "mismo",
+      "kind": "quiz",
+      "pauseAt": 8.14,
+      "context": "Sí, por eso ___ Por eso quiero guiarte Quiero evitarte malos ratos y futuros arrepentimientos Pero yo no quiero que me evites eso",
+      "options": [
+        "mismo",
+        "quiero",
+        "guiarte"
+      ],
+      "answer": "mismo",
+      "accept": [],
+      "translation": {
+        "en": "same",
+        "uk": "те саме"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pues",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ ya no Tampoco tienes que recordármelo Yo llamo a la Terti y vamos a la Charo Vamos",
+      "options": [
+        "pues",
+        "mismo",
+        "quiero"
+      ],
+      "answer": "pues",
+      "accept": [],
+      "translation": {
+        "en": "well",
+        "uk": "добре"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-005",
+  "title": {
+    "es": "Conversación política 005",
+    "en": "Political conversation 005",
+    "uk": "Політична розмова 005"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-005/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-005/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.55,
+      "es": "que el pp creo que se equivoca se equivoca si piensa que carolina toda va a ser presidenta de chile porque no lo va a hacer por la gente no es tonta en",
+      "tr": {
+        "en": "I think the PP is wrong, he is wrong if he thinks that Carolina is going to be president of Chile because she is not going to do it for the people, she is not stupid in",
+        "uk": "Я думаю, що ПП помиляється, він помиляється, якщо думає, що Кароліна стане президентом Чилі, тому що вона не збирається робити це для людей, вона не дурна в"
+      }
+    },
+    {
+      "start": 7.55,
+      "end": 11.65,
+      "es": "y resulta que cuando le tocó gobernar gobernó con su amigo porque no gobernó con el",
+      "tr": {
+        "en": "and it turns out that when it was his turn to govern, he governed with his friend because he did not govern with",
+        "uk": "і виявляється, що коли настала його черга керувати, він керував разом зі своїм другом, тому що він не керував з ним"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "creo",
+      "kind": "quiz",
+      "pauseAt": 7.45,
+      "context": "que el pp ___ que se equivoca se equivoca si piensa que carolina toda va a ser presidenta de chile porque no lo va a hacer por la gente no es tonta en",
+      "options": [
+        "creo",
+        "equivoca",
+        "piensa"
+      ],
+      "answer": "creo",
+      "accept": [],
+      "translation": {
+        "en": "believe",
+        "uk": "вірити"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "resulta",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "y ___ que cuando le tocó gobernar gobernó con su amigo porque no gobernó con el",
+      "options": [
+        "resulta",
+        "creo",
+        "equivoca"
+      ],
+      "answer": "resulta",
+      "accept": [],
+      "translation": {
+        "en": "it turns out",
+        "uk": "виявляється"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

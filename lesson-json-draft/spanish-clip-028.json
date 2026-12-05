@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-028",
+  "title": {
+    "es": "Conversaciones cotidianas 028",
+    "en": "Everyday conversations 028",
+    "uk": "Повсякденні розмови 028"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-028/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-028/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.26,
+      "es": "Sí Yo no hablo más No tengo que hablar más ¿Qué tengo que hacer? ¿No hablar? Che, no, pará",
+      "tr": {
+        "en": "Yes I don't talk anymore I don't have to talk anymore What do I have to do? Not talking? Hey, no, stop",
+        "uk": "Так, я більше не розмовляю, мені більше не потрібно говорити. Що я маю робити? не розмовляєш? Гей, ні, припини"
+      }
+    },
+    {
+      "start": 6.26,
+      "end": 13.65,
+      "es": "Vamos a buscar un celu a ver si, tipo, vamos a anunciar Hola, hola, hola, hola, hola, hola, hola, hola, hola",
+      "tr": {
+        "en": "Let's go look for a cell phone and see if, guy, we're going to announce Hello, hello, hello, hello, hello, hello, hello, hello, hello",
+        "uk": "Давай пошукаємо мобільний телефон і подивимось, хлопче, ми будемо оголосити Привіт, привіт, привіт, привіт, привіт, привіт, привіт, привіт, привіт"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "hablo",
+      "kind": "quiz",
+      "pauseAt": 6.16,
+      "context": "Sí Yo no ___ más No tengo que hablar más ¿Qué tengo que hacer? ¿No hablar? Che, no, pará",
+      "options": [
+        "hablo",
+        "tengo",
+        "hablar"
+      ],
+      "answer": "hablo",
+      "accept": [],
+      "translation": {
+        "en": "speak",
+        "uk": "говорити"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "vamos",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "___ a buscar un celu a ver si, tipo, vamos a anunciar Hola, hola, hola, hola, hola, hola, hola, hola, hola",
+      "options": [
+        "vamos",
+        "hablo",
+        "tengo"
+      ],
+      "answer": "vamos",
+      "accept": [],
+      "translation": {
+        "en": "come on",
+        "uk": "давай"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

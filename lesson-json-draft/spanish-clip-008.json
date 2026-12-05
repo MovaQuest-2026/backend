@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-008",
+  "title": {
+    "es": "Conversación política 008",
+    "en": "Political conversation 008",
+    "uk": "Політична розмова 008"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-008/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-008/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.31,
+      "es": "si alguien tiene un hoy pero mira",
+      "tr": {
+        "en": "if someone has a today but look",
+        "uk": "якщо у когось сьогодні але подивіться"
+      }
+    },
+    {
+      "start": 2.31,
+      "end": 9.08,
+      "es": "a mí con la ministra del interior el abuso y la violencia política el de parte de ella ha sido brutal",
+      "tr": {
+        "en": "To me with the Minister of the Interior, the abuse and political violence on her part has been brutal.",
+        "uk": "Для мене та міністра внутрішніх справ зловживання та політичне насильство з її боку були жорстокими."
+      }
+    },
+    {
+      "start": 9.08,
+      "end": 13.5,
+      "es": "muy amorosos pero está dentro del gobierno entonces no puedo hacer",
+      "tr": {
+        "en": "very loving but it's within the government so I can't do it",
+        "uk": "дуже люблячий, але це всередині уряду, тому я не можу цього зробити"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "alguien",
+      "kind": "quiz",
+      "pauseAt": 2.21,
+      "context": "si ___ tiene un hoy pero mira",
+      "options": [
+        "alguien",
+        "tiene",
+        "pero"
+      ],
+      "answer": "alguien",
+      "accept": [],
+      "translation": {
+        "en": "someone",
+        "uk": "хтось"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "ministra",
+      "kind": "quiz",
+      "pauseAt": 8.98,
+      "context": "a mí con la ___ del interior el abuso y la violencia política el de parte de ella ha sido brutal",
+      "options": [
+        "ministra",
+        "alguien",
+        "tiene"
+      ],
+      "answer": "ministra",
+      "accept": [],
+      "translation": {
+        "en": "minister",
+        "uk": "міністр"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "amorosos",
+      "kind": "quiz",
+      "pauseAt": 13.4,
+      "context": "muy ___ pero está dentro del gobierno entonces no puedo hacer",
+      "options": [
+        "amorosos",
+        "alguien",
+        "tiene"
+      ],
+      "answer": "amorosos",
+      "accept": [],
+      "translation": {
+        "en": "loving",
+        "uk": "люблячий"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

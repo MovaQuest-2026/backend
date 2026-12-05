@@ -1,0 +1,106 @@
+{
+  "id": "spanish-clip-018",
+  "title": {
+    "es": "Conversación política 018",
+    "en": "Political conversation 018",
+    "uk": "Політична розмова 018"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-018/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-018/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.81,
+      "es": "la caja chica sería interesante que nos dijera dónde",
+      "tr": {
+        "en": "petty cash would be interesting if you told us where",
+        "uk": "дрібна готівка була б цікава, якби ви сказали нам, де"
+      }
+    },
+    {
+      "start": 3.81,
+      "end": 11.08,
+      "es": "independencia creo que voy a tener la libertad para interpretar mejor a la gente que es lo que hoy día",
+      "tr": {
+        "en": "independence, I think I will have the freedom to interpret people better, which is what I do today.",
+        "uk": "Незалежність, я думаю, я буду мати свободу краще інтерпретувати людей, що я й роблю сьогодні."
+      }
+    },
+    {
+      "start": 11.08,
+      "end": 13.5,
+      "es": "del día de hoy muchachos fíjese yo",
+      "tr": {
+        "en": "today guys, look at me",
+        "uk": "сьогодні, хлопці, подивіться на мене"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "caja",
+      "kind": "quiz",
+      "pauseAt": 3.71,
+      "context": "la ___ chica sería interesante que nos dijera dónde",
+      "options": [
+        "caja",
+        "chica",
+        "sería"
+      ],
+      "answer": "caja",
+      "accept": [],
+      "translation": {
+        "en": "box",
+        "uk": "коробка"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "independencia",
+      "kind": "quiz",
+      "pauseAt": 10.98,
+      "context": "___ creo que voy a tener la libertad para interpretar mejor a la gente que es lo que hoy día",
+      "options": [
+        "independencia",
+        "caja",
+        "chica"
+      ],
+      "answer": "independencia",
+      "accept": [],
+      "translation": {
+        "en": "independence",
+        "uk": "незалежність"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "muchachos",
+      "kind": "quiz",
+      "pauseAt": 13.4,
+      "context": "del día de hoy ___ fíjese yo",
+      "options": [
+        "muchachos",
+        "caja",
+        "chica"
+      ],
+      "answer": "muchachos",
+      "accept": [],
+      "translation": {
+        "en": "boys",
+        "uk": "хлопці"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

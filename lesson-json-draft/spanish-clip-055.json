@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-055",
+  "title": {
+    "es": "Escenas familiares 055",
+    "en": "Family scenes 055",
+    "uk": "Сімейні сцени 055"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-055/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-055/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.37,
+      "es": "¿le compraste el regalo por el día de la madre? No, no, no, no ¿Y tus zapatillas nuevas? No",
+      "tr": {
+        "en": "Did you buy her a gift for Mother's Day? No, no, no, no And your new sneakers? No",
+        "uk": "Ти купив їй подарунок до Дня матері? Ні, ні, ні, ні А твої нові кросівки? немає"
+      }
+    },
+    {
+      "start": 6.37,
+      "end": 10.65,
+      "es": "cuida bien a nuestra hija, ¿sí? Sí, sí, por supuesto, eso haré",
+      "tr": {
+        "en": "Take good care of our daughter, okay? Yes, yes, of course, I will do that",
+        "uk": "Дбайте про нашу дочку, гаразд? Так, так, звичайно, я це зроблю"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "compraste",
+      "kind": "quiz",
+      "pauseAt": 6.27,
+      "context": "¿le ___ el regalo por el día de la madre? No, no, no, no ¿Y tus zapatillas nuevas? No",
+      "options": [
+        "compraste",
+        "regalo",
+        "madre"
+      ],
+      "answer": "compraste",
+      "accept": [],
+      "translation": {
+        "en": "you bought",
+        "uk": "ви купили"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "cuida",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "___ bien a nuestra hija, ¿sí? Sí, sí, por supuesto, eso haré",
+      "options": [
+        "cuida",
+        "compraste",
+        "regalo"
+      ],
+      "answer": "cuida",
+      "accept": [],
+      "translation": {
+        "en": "take care",
+        "uk": "піклуватися"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

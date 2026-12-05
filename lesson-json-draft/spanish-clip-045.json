@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-045",
+  "title": {
+    "es": "Conversaciones cotidianas 045",
+    "en": "Everyday conversations 045",
+    "uk": "Повсякденні розмови 045"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-045/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-045/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 4.43,
+      "es": "Sí ¿Qué es lo que hay? Para cagar Para cagar ¿Hay un baño como japonés?",
+      "tr": {
+        "en": "Yes What is there? To shit To shit Is there a bathroom like Japanese?",
+        "uk": "Так, що там? Срати Срати Чи є така ванна кімната, як японська?"
+      }
+    },
+    {
+      "start": 4.43,
+      "end": 12.65,
+      "es": "Eso... No, no Por qué todos usan gorras? Porque somos los gorreros nosotros Somos los gorreados Los gorreados Somos los gorreados Somos",
+      "tr": {
+        "en": "That... No, no Why does everyone wear caps? Because we are the gorreros we are the gorreados The gorreados We are the gorreados We are",
+        "uk": "Це... Ні, ні Чому всі носять кепки? Тому що ми є gorreros ми є gorreados The gorreados Ми є gorreados Ми є"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "para",
+      "kind": "quiz",
+      "pauseAt": 4.33,
+      "context": "Sí ¿Qué es lo que hay? ___ cagar Para cagar ¿Hay un baño como japonés?",
+      "options": [
+        "para",
+        "cagar",
+        "baño"
+      ],
+      "answer": "para",
+      "accept": [],
+      "translation": {
+        "en": "for",
+        "uk": "для"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "todos",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "Eso... No, no Por qué ___ usan gorras? Porque somos los gorreros nosotros Somos los gorreados Los gorreados Somos los gorreados Somos",
+      "options": [
+        "todos",
+        "para",
+        "cagar"
+      ],
+      "answer": "todos",
+      "accept": [],
+      "translation": {
+        "en": "all",
+        "uk": "все"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

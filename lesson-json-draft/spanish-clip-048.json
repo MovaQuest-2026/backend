@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-048",
+  "title": {
+    "es": "Escenas familiares 048",
+    "en": "Family scenes 048",
+    "uk": "Сімейні сцени 048"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-048/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-048/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.68,
+      "es": "mala gracia la Lorena, ¿sí? Pobre el Tito que tiene que lidiar con ella todo el tiempo Y a vuelta ya",
+      "tr": {
+        "en": "bad grace Lorraine, yes? Poor Tito who has to deal with her all the time And come back now",
+        "uk": "погана благодать Лоррейн, так? Poor Tito who has to deal with her all the time And come back now"
+      }
+    },
+    {
+      "start": 5.68,
+      "end": 12.65,
+      "es": "nosotros mismos lo hicimos, con mucho esfuerzo Con ayuda del abuelito linda Todo riquísimo, muy bien Bueno, ahora sí a tragar",
+      "tr": {
+        "en": "We did it ourselves, with a lot of effort With the help of grandpa Linda Everything was delicious, very good Well, now let's swallow",
+        "uk": "Ми зробили це самі, з великими зусиллями За допомогою дідуся Лінди Все було смачно, дуже добре Ну, а тепер давайте ковтати"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "mala",
+      "kind": "quiz",
+      "pauseAt": 5.58,
+      "context": "___ gracia la Lorena, ¿sí? Pobre el Tito que tiene que lidiar con ella todo el tiempo Y a vuelta ya",
+      "options": [
+        "mala",
+        "gracia",
+        "lorena"
+      ],
+      "answer": "mala",
+      "accept": [],
+      "translation": {
+        "en": "bad",
+        "uk": "погано"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "nosotros",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___ mismos lo hicimos, con mucho esfuerzo Con ayuda del abuelito linda Todo riquísimo, muy bien Bueno, ahora sí a tragar",
+      "options": [
+        "nosotros",
+        "mala",
+        "gracia"
+      ],
+      "answer": "nosotros",
+      "accept": [],
+      "translation": {
+        "en": "us",
+        "uk": "нас"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

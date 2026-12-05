@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-063",
+  "title": {
+    "es": "Conversaciones sobre comida 063",
+    "en": "Food conversations 063",
+    "uk": "Розмови про їжу 063"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-063/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-063/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.64,
+      "es": "Pero tú jamás me dejarías solo ¿Trolli? No Mike",
+      "tr": {
+        "en": "But you would never leave me alone, Trolli? Not Mike",
+        "uk": "Але ти ніколи не залишиш мене одного, Троллі? Не Майк"
+      }
+    },
+    {
+      "start": 3.64,
+      "end": 10.65,
+      "es": "yo nunca te dejaría solo Bueno, si querías enseñarme algo Pudiste enseñarme a hacer chocolate",
+      "tr": {
+        "en": "I would never leave you alone Well, if you wanted to teach me something, you could have taught me how to make chocolate.",
+        "uk": "Я б ніколи не залишив тебе одного Ну, якби ти хотів мене чогось навчити, ти міг би навчити мене робити шоколад."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "pero",
+      "kind": "quiz",
+      "pauseAt": 3.54,
+      "context": "___ tú jamás me dejarías solo ¿Trolli? No Mike",
+      "options": [
+        "pero",
+        "jamás",
+        "dejarías"
+      ],
+      "answer": "pero",
+      "accept": [],
+      "translation": {
+        "en": "but",
+        "uk": "але"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "nunca",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "yo ___ te dejaría solo Bueno, si querías enseñarme algo Pudiste enseñarme a hacer chocolate",
+      "options": [
+        "nunca",
+        "pero",
+        "jamás"
+      ],
+      "answer": "nunca",
+      "accept": [],
+      "translation": {
+        "en": "never",
+        "uk": "ніколи"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

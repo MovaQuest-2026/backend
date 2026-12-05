@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-001",
+  "title": {
+    "es": "Conversación política 001",
+    "en": "Political conversation 001",
+    "uk": "Політична розмова 001"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-001/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-001/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.64,
+      "es": "porque es fácil cuando uno no le gusta algo de su partido renunciar no es tan fácil en realidad pero tú viste la pelea internamente no sé yo di",
+      "tr": {
+        "en": "Because it's easy when you don't like something about your party to resign. It's not really that easy, but you saw the fight internally. I don't know. I say.",
+        "uk": "Тому що легко піти у відставку, коли тобі щось не подобається у партії. Насправді це не так просто, але ви самі бачили боротьбу. не знаю кажу я."
+      }
+    },
+    {
+      "start": 7.64,
+      "end": 13.65,
+      "es": "la pelea internamente en la pública en la privada o sea y no es ahora yo vengo dando una pelea interna por cambios",
+      "tr": {
+        "en": "the fight internally in the public in the private that is, and it is not now I have been fighting internally for changes",
+        "uk": "внутрішня боротьба в публічному та приватному, тобто це не зараз, я внутрішньо боровся за зміни"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "porque",
+      "kind": "quiz",
+      "pauseAt": 7.54,
+      "context": "___ es fácil cuando uno no le gusta algo de su partido renunciar no es tan fácil en realidad pero tú viste la pelea internamente no sé yo di",
+      "options": [
+        "porque",
+        "fácil",
+        "gusta"
+      ],
+      "answer": "porque",
+      "accept": [],
+      "translation": {
+        "en": "because",
+        "uk": "тому що"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "pelea",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "la ___ internamente en la pública en la privada o sea y no es ahora yo vengo dando una pelea interna por cambios",
+      "options": [
+        "pelea",
+        "porque",
+        "fácil"
+      ],
+      "answer": "pelea",
+      "accept": [],
+      "translation": {
+        "en": "fight",
+        "uk": "боротися"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

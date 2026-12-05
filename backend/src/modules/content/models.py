@@ -1,12 +1,16 @@
 """Lesson catalog and binary media stored in PostgreSQL."""
 
 from datetime import date
+from typing import Any
 
-from sqlalchemy import Boolean, Date, Index, Integer, LargeBinary, String, Text
+from sqlalchemy import JSON, Boolean, Date, ForeignKey, Index, Integer, LargeBinary, String, Text
+from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column
 
 from ...infrastructure.database.models import TimestampMixin
 from ...infrastructure.database.session import Base
+
+LESSON_CONTENT_JSON = JSON().with_variant(JSONB(), "postgresql")
 
 
 class Lesson(Base, TimestampMixin):
@@ -51,3 +55,14 @@ class MediaVideo(Base, TimestampMixin):
     content: Mapped[bytes] = mapped_column(LargeBinary, nullable=False)
 
     __table_args__ = (Index("ix_media_videos_created", "created_at", "id"),)
+
+
+class LessonContent(Base, TimestampMixin):
+    """Structured cues and gaps belonging to one lesson."""
+
+    __tablename__ = "lesson_contents"
+
+    lesson_id: Mapped[str] = mapped_column(
+        String(128), ForeignKey("lessons.slug", ondelete="CASCADE"), primary_key=True
+    )
+    payload: Mapped[dict[str, Any]] = mapped_column(LESSON_CONTENT_JSON, nullable=False)

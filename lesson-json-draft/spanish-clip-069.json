@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-069",
+  "title": {
+    "es": "Conversaciones sobre comida 069",
+    "en": "Food conversations 069",
+    "uk": "Розмови про їжу 069"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 13,
+  "cover": "/clips/spanish-clip-069/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-069/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.2,
+      "es": "que yo también quiero más Si no te conociera bien Diría que algo te",
+      "tr": {
+        "en": "that I also want more If I didn't know you well I would say that something bothers you",
+        "uk": "що я також хочу більше Якби я не знав вас добре, я б сказав, що вас щось турбує"
+      }
+    },
+    {
+      "start": 5.2,
+      "end": 12.65,
+      "es": "Timba, ¿me sirves un poco más, por favor? No puedo, MiguelCrab .es ya se las ha comido todas ¿Qué?",
+      "tr": {
+        "en": "Timba, can I have some more, please? I can't, MiguelCrab.es has already eaten them all. What?",
+        "uk": "Тимба, можна мені ще трохи, будь ласка? Я не можу, MiguelCrab.es уже з’їв їх усіх. що?"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "también",
+      "kind": "quiz",
+      "pauseAt": 5.1,
+      "context": "que yo ___ quiero más Si no te conociera bien Diría que algo te",
+      "options": [
+        "también",
+        "quiero",
+        "conociera"
+      ],
+      "answer": "también",
+      "accept": [],
+      "translation": {
+        "en": "also",
+        "uk": "також"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "timba",
+      "kind": "quiz",
+      "pauseAt": 12.55,
+      "context": "___, ¿me sirves un poco más, por favor? No puedo, MiguelCrab .es ya se las ha comido todas ¿Qué?",
+      "options": [
+        "timba",
+        "también",
+        "quiero"
+      ],
+      "answer": "timba",
+      "accept": [],
+      "translation": {
+        "en": "timba",
+        "uk": "темба"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

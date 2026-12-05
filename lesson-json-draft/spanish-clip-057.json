@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-057",
+  "title": {
+    "es": "Escenas familiares 057",
+    "en": "Family scenes 057",
+    "uk": "Сімейні сцени 057"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-057/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-057/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 6.39,
+      "es": "¿Qué ha ido a comprar? No, no sé. Pero le podemos imaginar porque... Se aproxima",
+      "tr": {
+        "en": "What have you gone to buy? No, I don't know. But we can imagine it because... It is approaching",
+        "uk": "Що ти пішов купити? Ні, я не знаю. Але ми можемо це уявити, тому що... Воно наближається"
+      }
+    },
+    {
+      "start": 6.39,
+      "end": 11.65,
+      "es": "abuela Sobre todo en estos días Yo también te extraño mucho, abuela",
+      "tr": {
+        "en": "grandma. Especially these days. I miss you a lot too, grandma.",
+        "uk": "бабуся. Особливо в ці дні. Я теж дуже сумую за тобою, бабуся."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "comprar",
+      "kind": "quiz",
+      "pauseAt": 6.29,
+      "context": "¿Qué ha ido a ___? No, no sé. Pero le podemos imaginar porque... Se aproxima",
+      "options": [
+        "comprar",
+        "pero",
+        "podemos"
+      ],
+      "answer": "comprar",
+      "accept": [],
+      "translation": {
+        "en": "buy",
+        "uk": "купити"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "abuela",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "___ Sobre todo en estos días Yo también te extraño mucho, abuela",
+      "options": [
+        "abuela",
+        "comprar",
+        "pero"
+      ],
+      "answer": "abuela",
+      "accept": [],
+      "translation": {
+        "en": "grandmother",
+        "uk": "бабуся"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

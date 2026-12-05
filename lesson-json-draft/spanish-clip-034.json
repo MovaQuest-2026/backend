@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-034",
+  "title": {
+    "es": "Conversaciones cotidianas 034",
+    "en": "Everyday conversations 034",
+    "uk": "Повсякденні розмови 034"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 11,
+  "cover": "/clips/spanish-clip-034/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-034/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.81,
+      "es": "Yo no recomiendo nada, investíen por su cuenta Muchas gracias, che Comprar oro, comprar criptos Che, ¿alguien está viendo el chat? Yo",
+      "tr": {
+        "en": "I do not recommend anything, invest on your own Thank you very much, che Buy gold, buy cryptos Che, is anyone watching the chat? I",
+        "uk": "Нічого не рекомендую, інвестуйте самі. Дуже дякую, че Купуйте золото, купуйте крипто Че, хтось дивиться чат? я"
+      }
+    },
+    {
+      "start": 7.81,
+      "end": 10.65,
+      "es": "acostado y estar streamiendo ¿Eh? ¿Eh? No, no, no",
+      "tr": {
+        "en": "lying down and streaming, huh? Hey? No, no, no",
+        "uk": "лежачи і стрімінг, га? привіт Ні, ні, ні"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "recomiendo",
+      "kind": "quiz",
+      "pauseAt": 7.71,
+      "context": "Yo no ___ nada, investíen por su cuenta Muchas gracias, che Comprar oro, comprar criptos Che, ¿alguien está viendo el chat? Yo",
+      "options": [
+        "recomiendo",
+        "nada",
+        "investíen"
+      ],
+      "answer": "recomiendo",
+      "accept": [],
+      "translation": {
+        "en": "I recommend",
+        "uk": "рекомендую"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "acostado",
+      "kind": "quiz",
+      "pauseAt": 10.55,
+      "context": "___ y estar streamiendo ¿Eh? ¿Eh? No, no, no",
+      "options": [
+        "acostado",
+        "recomiendo",
+        "nada"
+      ],
+      "answer": "acostado",
+      "accept": [],
+      "translation": {
+        "en": "lying down",
+        "uk": "лежачи"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

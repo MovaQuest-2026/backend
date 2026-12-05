@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-064",
+  "title": {
+    "es": "Conversaciones sobre comida 064",
+    "en": "Food conversations 064",
+    "uk": "Розмови про їжу 064"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 12,
+  "cover": "/clips/spanish-clip-064/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-064/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.48,
+      "es": "¿Qué llevas ahí? Es una olla de lentejas Mi abuela me ha enseñado a prepararlas Perdón por no tocar la puerta Pero esto pesa",
+      "tr": {
+        "en": "What do you have there? It's a pot of lentils My grandmother taught me how to prepare them Sorry for not knocking on the door But this is heavy",
+        "uk": "Що у вас там? Це горщик сочевиці. Моя бабуся навчила мене готувати її. Вибачте, що не постукала в двері, але це важко"
+      }
+    },
+    {
+      "start": 7.48,
+      "end": 11.65,
+      "es": "¿Cómo? Pero se acabamos de empezar ¿Me puedes servir más? Espera Timba",
+      "tr": {
+        "en": "As? But we've just started. Can you help me more? Wait Timba",
+        "uk": "Як? Але ми тільки почали. Чи можете ви мені допомогти? Зачекай Тимба"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "llevas",
+      "kind": "quiz",
+      "pauseAt": 7.38,
+      "context": "¿Qué ___ ahí? Es una olla de lentejas Mi abuela me ha enseñado a prepararlas Perdón por no tocar la puerta Pero esto pesa",
+      "options": [
+        "llevas",
+        "olla",
+        "lentejas"
+      ],
+      "answer": "llevas",
+      "accept": [],
+      "translation": {
+        "en": "you carry",
+        "uk": "ви носите"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "cómo",
+      "kind": "quiz",
+      "pauseAt": 11.55,
+      "context": "¿___? Pero se acabamos de empezar ¿Me puedes servir más? Espera Timba",
+      "options": [
+        "cómo",
+        "llevas",
+        "olla"
+      ],
+      "answer": "cómo",
+      "accept": [],
+      "translation": {
+        "en": "as",
+        "uk": "як"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}

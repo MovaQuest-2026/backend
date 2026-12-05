@@ -1,0 +1,79 @@
+{
+  "id": "spanish-clip-050",
+  "title": {
+    "es": "Escenas familiares 050",
+    "en": "Family scenes 050",
+    "uk": "Сімейні сцени 050"
+  },
+  "description": {
+    "es": "Escucha la escena y elige la palabra correcta en las pausas.",
+    "en": "Listen to the scene and choose the correct word during the pauses.",
+    "uk": "Слухай сцену та обирай правильне слово під час пауз."
+  },
+  "targetLanguage": "es",
+  "level": "A2",
+  "durationSec": 14,
+  "cover": "/clips/spanish-clip-050/cover.jpg",
+  "video": {
+    "type": "file",
+    "src": "/clips/spanish-clip-050/video.mp4"
+  },
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 7.22,
+      "es": "que es bien importante de vuelta a ver ¿Ah? ¿Cuál va? El día de los seres",
+      "tr": {
+        "en": "which is very important to see again, Ah? Which one goes? The day of beings",
+        "uk": "що дуже важливо побачити знову, а? Яка йде? День істот"
+      }
+    },
+    {
+      "start": 7.22,
+      "end": 13.65,
+      "es": "Y extrañamos más que nunca Quisiéramos que estés aquí Para decirte",
+      "tr": {
+        "en": "And we miss it more than ever We would like you to be here To tell you",
+        "uk": "І ми сумуємо за цим більше, ніж будь-коли. Ми б хотіли, щоб ти був тут, щоб розповісти тобі"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "id": "bien",
+      "kind": "quiz",
+      "pauseAt": 7.12,
+      "context": "que es ___ importante de vuelta a ver ¿Ah? ¿Cuál va? El día de los seres",
+      "options": [
+        "bien",
+        "importante",
+        "vuelta"
+      ],
+      "answer": "bien",
+      "accept": [],
+      "translation": {
+        "en": "good",
+        "uk": "добре"
+      },
+      "maxAttempts": 3
+    },
+    {
+      "id": "extrañamos",
+      "kind": "quiz",
+      "pauseAt": 13.55,
+      "context": "Y ___ más que nunca Quisiéramos que estés aquí Para decirte",
+      "options": [
+        "extrañamos",
+        "bien",
+        "importante"
+      ],
+      "answer": "extrañamos",
+      "accept": [],
+      "translation": {
+        "en": "we miss",
+        "uk": "ми сумуємо"
+      },
+      "maxAttempts": 3
+    }
+  ]
+}
