@@ -38,6 +38,7 @@ CREATE_TABLES_ON_STARTUP=true   # on by default in local and development only
 | `CREATE_TABLES_ON_STARTUP` | `true` in local and development, `false` otherwise | Auto-create tables from models on startup; production refuses `true` |
 | `POSTGRES_POOL_SIZE` | `20` | SQLAlchemy connection pool size |
 | `POSTGRES_MAX_OVERFLOW` | `0` | Pool overflow connections |
+| `POSTGRES_POOL_TIMEOUT` | `5` | Seconds to wait for a pooled connection before failing fast |
 | `POSTGRES_POOL_PRE_PING` | `true` | Test a pooled connection before use, replacing ones the server has dropped |
 | `POSTGRES_POOL_RECYCLE` | `-1` | Discard connections older than N seconds (`-1` disables) |
 

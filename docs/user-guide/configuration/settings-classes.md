@@ -91,6 +91,7 @@ class DatabaseSettings(BaseSettings):
         "CREATE_TABLES_ON_STARTUP", default=_creates_tables_by_default(), cast=bool
     )
     POSTGRES_POOL_SIZE: int = config("POSTGRES_POOL_SIZE", default=20, cast=int)
+    POSTGRES_POOL_TIMEOUT: int = config("POSTGRES_POOL_TIMEOUT", default=5, cast=int)
 
     @property
     def DATABASE_URL(self) -> str:
