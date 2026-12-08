@@ -40,6 +40,7 @@ class TestBuildEngine:
         kwargs = create.call_args.kwargs
         assert "pool_size" in kwargs
         assert "max_overflow" in kwargs
+        assert "pool_timeout" in kwargs
         assert "pool_pre_ping" in kwargs
         assert "pool_recycle" in kwargs
 

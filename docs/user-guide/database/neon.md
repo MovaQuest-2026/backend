@@ -109,6 +109,7 @@ Trim the pool while you're there. `POSTGRES_POOL_SIZE` defaults to `20` per proc
 ```env
 POSTGRES_POOL_SIZE=10
 POSTGRES_MAX_OVERFLOW=5
+POSTGRES_POOL_TIMEOUT=5
 ```
 
 The Taskiq worker needs none of this: it uses a `NullPool` and opens a fresh connection per task, so there's nothing pooled to go stale.

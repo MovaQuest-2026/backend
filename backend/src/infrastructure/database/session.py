@@ -159,6 +159,7 @@ def build_engine(url: str | None = None, **overrides: Any) -> Engine:
     if "poolclass" not in overrides and not normalized_url.startswith("sqlite"):
         options["pool_size"] = settings.POSTGRES_POOL_SIZE
         options["max_overflow"] = settings.POSTGRES_MAX_OVERFLOW
+        options["pool_timeout"] = settings.POSTGRES_POOL_TIMEOUT
     options.update(overrides)
 
     return create_engine(normalized_url, **options)

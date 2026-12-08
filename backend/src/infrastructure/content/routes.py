@@ -7,7 +7,7 @@ from urllib.parse import quote
 
 from fastapi import APIRouter, File, Query, Request, UploadFile, status
 from fastapi.responses import Response
-from sqlalchemy import delete, select
+from sqlalchemy import delete, func, select
 from sqlalchemy.exc import IntegrityError
 
 from ...infrastructure.auth.deps import CurrentSuperUserDep
@@ -31,6 +31,7 @@ VideoName = Annotated[
 
 _ALLOWED_EXTENSIONS = frozenset({".mp4", ".m4v", ".mov", ".webm"})
 _CHUNK_SIZE = 1024 * 1024
+_MAX_OPEN_ENDED_RANGE_BYTES = 2 * 1024 * 1024
 
 
 def _content_type(name: str, submitted: str | None = None) -> str:
@@ -181,21 +182,39 @@ async def upload_video(
 
 @router.get("/videos/{name}", response_model=None, summary="Stream a video")
 async def stream_video(name: str, request: Request, db: AsyncSessionDep) -> Response:
-    """Serve a DB-backed video and honor a single HTTP byte range for media players."""
+    """Serve a DB-backed video without loading its whole BYTEA into application memory."""
     _validate_name(name)
-    video = await db.scalar(select(MediaVideo).where(MediaVideo.name == name))
+    metadata = await db.execute(
+        select(
+            MediaVideo.name,
+            MediaVideo.content_type,
+            MediaVideo.size_bytes,
+            MediaVideo.checksum_sha256,
+        ).where(MediaVideo.name == name)
+    )
+    video = metadata.one_or_none()
     if video is None:
         raise HTTPException(status_code=404, detail="Video not found.")
 
-    start, end = _requested_range(request.headers.get("range"), video.size_bytes)
-    body = video.content[start : end + 1]
+    range_header = request.headers.get("range")
+    start, end = _requested_range(range_header, video.size_bytes)
+    body = await db.scalar(
+        select(func.substring(MediaVideo.content, start + 1, end - start + 1)).where(MediaVideo.name == name)
+    )
+    if body is None:
+        raise HTTPException(status_code=404, detail="Video not found.")
+
+    # The dependency closes the session after the handler returns as a safety net. Close
+    # it here as well so the connection is returned before Starlette sends the body.
+    await db.close()
+    body = bytes(body)
     headers = {
         "Accept-Ranges": "bytes",
         "Content-Length": str(len(body)),
         "Content-Disposition": f'inline; filename="{video.name}"',
         "ETag": f'"{video.checksum_sha256}"',
     }
-    if start != 0 or end != video.size_bytes - 1:
+    if range_header is not None:
         headers["Content-Range"] = f"bytes {start}-{end}/{video.size_bytes}"
         return Response(
             content=body,
@@ -231,7 +250,7 @@ def _requested_range(value: str | None, size: int) -> tuple[int, int]:
                 raise ValueError
             return max(0, size - suffix), size - 1
         start = int(raw_start)
-        end = int(raw_end) if raw_end else size - 1
+        end = int(raw_end) if raw_end else min(size - 1, start + _MAX_OPEN_ENDED_RANGE_BYTES - 1)
     except ValueError as error:
         raise HTTPException(
             status_code=416,

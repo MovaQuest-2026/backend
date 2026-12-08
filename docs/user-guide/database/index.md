@@ -171,6 +171,7 @@ POSTGRES_DB=postgres
 POSTGRES_ASYNC_PREFIX=postgresql+asyncpg://
 POSTGRES_POOL_SIZE=20
 POSTGRES_MAX_OVERFLOW=0
+POSTGRES_POOL_TIMEOUT=5       # seconds; fail fast when the pool is exhausted
 CREATE_TABLES_ON_STARTUP=true   # the default in local and development
 ```
 
